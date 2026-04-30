@@ -1,0 +1,154 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 10:41:19] [INFO] Benchmark: b
+[2026-04-29 10:41:19] [INFO] Iterations: 1
+[2026-04-29 10:41:19] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 10:41:19] [INFO] Building b
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 162B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:latest
+#2 DONE 0.9s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 35B done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b
+#5 resolve docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b 0.0s done
+#5 DONE 0.0s
+
+#6 [2/4] RUN apt-get update
+#6 CACHED
+
+#7 [3/4] RUN apt-get install bonnie++
+#7 CACHED
+
+#8 [4/4] COPY entrypoint.sh /
+#8 CACHED
+
+#9 exporting to image
+#9 exporting layers done
+#9 exporting manifest sha256:ebf8ddad5e4362ecb1339bfa2608af3ab7f5a122fb7fb729406226fef14f301e 0.0s done
+#9 exporting config sha256:3313f29435089289fd00a69ffd6fa325a581170e3eda424a576cef1cb7bd72ed 0.0s done
+#9 exporting attestation manifest sha256:211220723660fdebb2d04dd49c74dee88272219a1da43ade16e9f076941ff605 0.0s done
+#9 exporting manifest list sha256:aff3f03d701503bc4c17f6cd5c624294649658d64a8f0944c4cdd6fc97d5e0da 0.0s done
+#9 naming to docker.io/library/bonnie:latest
+#9 naming to docker.io/library/bonnie:latest done
+#9 unpacking to docker.io/library/bonnie:latest done
+#9 DONE 0.2s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 10:41:21] [INFO] [Runtime=runc] [Benchmark=b] [Iteration=1/1]
+[2026-04-29 10:41:21] [INFO] Running b (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --name bonnie --cpuset-cpus=0-7 bonnie 1
+d8777fa0a3ac90852816762065ceb8c7ebefc768dce150e522269581f01b4099
+Using uid:0, gid:0.
+Writing intelligently...done
+Rewriting...done
+Reading intelligently...done
+start 'em...done...done...done...done...done...
+Version 2.00a       ------Sequential Output------ --Sequential Input- --Random-
+                    -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+Name:Size etc        /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+TEST            16G            186m  23  161m  14            517m  31  7870 168
+Latency                        2683ms    4890ms             16793us    4186us
+
+1.98,2.00a,TEST,1,1777459289,16G,,8192,5,,,190235,23,164934,14,,,529862,31,7870,168,,,,,,,,,,,,,,,,,,,2683ms,4890ms,,16793us,4186us,,,,,,
+bonnie
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 10:45:07] [INFO] [Runtime=crun] [Benchmark=b] [Iteration=1/1]
+[2026-04-29 10:45:07] [INFO] Running b (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --name bonnie --cpuset-cpus=0-7 bonnie 1
+56c23493be561a1c7db65752b17b9a946f0c95ced763ad19c4b1d7aeee77addc
+Using uid:0, gid:0.
+Writing intelligently...done
+Rewriting...done
+Reading intelligently...done
+start 'em...done...done...done...done...done...
+Version 2.00a       ------Sequential Output------ --Sequential Input- --Random-
+                    -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+Name:Size etc        /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+TEST            16G            250m  28  168m  17            535m  33  4358 124
+Latency                         164ms    4821ms             11819us   32759us
+
+1.98,2.00a,TEST,1,1777459511,16G,,8192,5,,,255968,28,172439,17,,,547527,33,4358,124,,,,,,,,,,,,,,,,,,,164ms,4821ms,,11819us,32759us,,,,,,
+bonnie
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 10:48:26] [INFO] [Runtime=youki] [Benchmark=b] [Iteration=1/1]
+[2026-04-29 10:48:26] [INFO] Running b (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name bonnie bonnie 1
+4688866715a7b09ff236dbf1955dfee1d52f011edf3d2115ff0502c72e859b9b
+Using uid:0, gid:0.
+Writing intelligently...done
+Rewriting...done
+Reading intelligently...done
+start 'em...done...done...done...done...done...
+Version 2.00a       ------Sequential Output------ --Sequential Input- --Random-
+                    -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+Name:Size etc        /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+TEST            16G            258m  25  176m  18            532m  32  1011  33
+Latency                         114ms    4523ms             27287us     640ms
+
+1.98,2.00a,TEST,1,1777459705,16G,,8192,5,,,263797,25,180158,18,,,545275,32,1011,33,,,,,,,,,,,,,,,,,,,114ms,4523ms,,27287us,640ms,,,,,,
+bonnie
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 10:51:49] [INFO] [Runtime=runsc] [Benchmark=b] [Iteration=1/1]
+[2026-04-29 10:51:49] [INFO] Running b (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --name bonnie --cpuset-cpus=0-7 bonnie 1
+7f16952fec331ebb3d460e371ba9db04735a45993203932421fdbfa894e3b058
+Using uid:0, gid:0.
+Writing intelligently...done
+Rewriting...done
+Reading intelligently...done
+start 'em...done...done...done...done...done...
+Version 2.00a       ------Sequential Output------ --Sequential Input- --Random-
+                    -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+Name:Size etc        /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+TEST            16G            244m  97 94.0m  96            101m  95  2977 2366
+Latency                        1147ms    7082ms              2819ms   32285us
+
+1.98,2.00a,TEST,1,1777459913,16G,,8192,5,,,250225,97,96265,96,,,102978,95,2977,2366,,,,,,,,,,,,,,,,,,,1147ms,7082ms,,2819ms,32285us,,,,,,
+bonnie
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 10:58:46] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=b] [Iteration=1/1]
+[2026-04-29 10:58:46] [INFO] Running b (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --name bonnie --cpuset-cpus=0-7 bonnie 1
+f24d474abf563859f925cd51ded3a4218ffebc3cc2df5b4c683f40c75563ecc1
+Using uid:0, gid:0.
+Writing intelligently...bonnie
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

@@ -1,0 +1,142 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-30 07:09:19] [INFO] Benchmark: sy
+[2026-04-30 07:09:19] [INFO] Iterations: 1
+[2026-04-30 07:09:19] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-30 07:09:19] [INFO] Building sy
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 237B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:latest
+#2 DONE 1.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 66B done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b
+#5 resolve docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b 0.1s done
+#5 DONE 0.1s
+
+#6 [2/6] RUN apt-get update
+#6 CACHED
+
+#7 [3/6] RUN apt-get install -y sysbench
+#7 CACHED
+
+#8 [4/6] RUN apt-get install -y python3
+#8 CACHED
+
+#9 [5/6] COPY mergeCSV.py /
+#9 CACHED
+
+#10 [6/6] COPY entrypoint.sh /
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:ea6a8f244994c9f838b1189087aa0db0d91d224ece2ac0ce3e326f18b9236fb2 done
+#11 exporting config sha256:50ce7df00433d28260ae0e60adb74f5387c94d207e56c2961c623c4fe4cdf0f2 done
+#11 exporting attestation manifest sha256:81219c6b8efdca5a1ce3dc490e0fe090bd1d14d20b83b1eba6da99835320e335 0.0s done
+#11 exporting manifest list sha256:ae87bd953b3ec05f99d6e4ba1296bc73f277bfb655a52fa3a1589c7a84d379b6 0.0s done
+#11 naming to docker.io/library/sysbench:latest done
+#11 unpacking to docker.io/library/sysbench:latest 0.0s done
+#11 DONE 0.2s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-30 07:09:23] [INFO] [Runtime=runc] [Benchmark=sy] [Iteration=1/1]
+[2026-04-30 07:09:23] [INFO] Running sy (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name sysbench sysbench 1
+docker: Error response from daemon: Conflict. The container name "/sysbench" is already in use by container "79b28c4b701402cb6cca236acac1bec0c4fb93a2eecfe7d9ea79f1fe36ff649d". You have to remove (or rename) that container to be able to reuse that name.
+
+Run 'docker run --help' for more information
+runtime:
+numIterations: 1
+TestNum,TestType,TotalTime(s),NumEvents,MetricValue,MinRespTime(ms),AvgRespTime(ms),MaxRespTime(ms),95RespTime(ms),ThreadFairEvt,ThreadFairStddev,EvtExecAvg,EvtExecStddev
+1,MEMORY,10.0025,54221937.0,52951.11,0.0,0.0,7.0,0.0,54221937.0,0.0,3.8617,0.0
+2,CPU,87.3712,10.0,0.11,17273.0,17450.0,17675.0,17752.8,5.0,0.0,87.252,0.12
+AVG,,48.687,27110973.5,26475.61,8636.5,8725.0,8841.0,8876.4,27110971.0,0.0,45.557,0.06
+sysbench
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-30 07:09:23] [INFO] [Runtime=crun] [Benchmark=sy] [Iteration=1/1]
+[2026-04-30 07:09:23] [INFO] Running sy (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name sysbench sysbench 1
+9b734485e5e929e162a426941192896dad54485f7a1ae091408f27706587009c
+runtime:
+numIterations: 1
+TestNum,TestType,TotalTime(s),NumEvents,MetricValue,MinRespTime(ms),AvgRespTime(ms),MaxRespTime(ms),95RespTime(ms),ThreadFairEvt,ThreadFairStddev,EvtExecAvg,EvtExecStddev
+1,MEMORY,10.0002,57491371.0,56143.92,0.0,0.0,5.0,0.0,57491371.0,0.0,3.8282,0.0
+2,CPU,84.9871,10.0,0.12,16666.0,16991.0,17174.0,17124.84,5.0,0.0,84.9565,0.03
+AVG,,47.494,28745690.5,28072.02,8333.0,8495.5,8589.5,8562.42,28745688.0,0.0,44.392,0.015
+sysbench
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-30 07:11:10] [INFO] [Runtime=youki] [Benchmark=sy] [Iteration=1/1]
+[2026-04-30 07:11:10] [INFO] Running sy (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name sysbench sysbench 1
+f618837c1bed0d07cb6c48f6ec2d3612fce66f037918a87f7d48ab0dde3e057f
+runtime:
+numIterations: 1
+TestNum,TestType,TotalTime(s),NumEvents,MetricValue,MinRespTime(ms),AvgRespTime(ms),MaxRespTime(ms),95RespTime(ms),ThreadFairEvt,ThreadFairStddev,EvtExecAvg,EvtExecStddev
+1,MEMORY,10.0002,57893789.0,56536.9,0.0,0.0,11.0,0.0,57893789.0,0.0,3.8319,0.0
+2,CPU,85.0563,10.0,0.12,16614.0,17006.0,17624.0,17752.8,5.0,0.0,85.033,0.02
+AVG,,47.528,28946899.5,28268.51,8307.0,8503.0,8817.5,8876.4,28946897.0,0.0,44.432,0.01
+sysbench
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-30 07:12:55] [INFO] [Runtime=runsc] [Benchmark=sy] [Iteration=1/1]
+[2026-04-30 07:12:56] [INFO] Running sy (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name sysbench sysbench 1
+510a4aae46985d1bf7cd17b1deddd0a7bf334ab9dda475b4907ee86bc9449e90
+runtime:
+numIterations: 1
+TestNum,TestType,TotalTime(s),NumEvents,MetricValue,MinRespTime(ms),AvgRespTime(ms),MaxRespTime(ms),95RespTime(ms),ThreadFairEvt,ThreadFairStddev,EvtExecAvg,EvtExecStddev
+1,CPU,84.9285,10.0,0.12,16758.0,16968.0,17468.0,17435.99,5.0,0.0,84.8426,0.08
+2,MEMORY,10.0008,54778947.0,53495.07,0.0,0.0,2.0,0.0,54778947.0,0.0,3.6625,0.0
+AVG,,47.465,27389478.5,26747.595,8379.0,8484.0,8735.0,8717.995,27389476.0,0.0,44.253,0.04
+sysbench
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-30 07:14:42] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=sy] [Iteration=1/1]
+[2026-04-30 07:14:42] [INFO] Running sy (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name sysbench sysbench 1
+ef06dec057d119dd2925b5e6da1b5a2b5500fe6c377b7f56df4400390d56febd
+runtime:
+numIterations: 1
+TestNum,TestType,TotalTime(s),NumEvents,MetricValue,MinRespTime(ms),AvgRespTime(ms),MaxRespTime(ms),95RespTime(ms),ThreadFairEvt,ThreadFairStddev,EvtExecAvg,EvtExecStddev
+1,CPU,86.8005,10.0,0.12,16841.0,17356.0,17860.0,17752.8,5.0,0.0,86.7826,0.02
+2,MEMORY,10.0013,51743096.0,50530.37,0.0,0.0,5.0,0.0,51743096.0,0.0,3.7855,0.0
+AVG,,48.401,25871553.0,25265.245,8420.5,8678.0,8932.5,8876.4,25871550.5,0.0,45.284,0.01
+sysbench
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

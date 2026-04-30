@@ -1,0 +1,199 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 09:58:11] [INFO] Benchmark: cb
+[2026-04-29 09:58:11] [INFO] Iterations: 1
+[2026-04-29 09:58:11] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 09:58:11] [INFO] Building cb
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 476B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/httpd:2.4
+#2 DONE 1.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/httpd:2.4@sha256:89a0b59e6d7285f00fc8df952a1579c31eb035cbdccb96690051e8bb6432cbea
+#5 resolve docker.io/library/httpd:2.4@sha256:89a0b59e6d7285f00fc8df952a1579c31eb035cbdccb96690051e8bb6432cbea 0.0s done
+#5 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 65B done
+#4 DONE 0.0s
+
+#6 [3/6] RUN rm -rf /usr/local/apache2/htdocs/*
+#6 CACHED
+
+#7 [4/6] COPY index.html /usr/local/apache2/htdocs/
+#7 CACHED
+
+#8 [5/6] COPY entrypoint.sh /usr/local/bin/entrypoint.sh
+#8 CACHED
+
+#9 [2/6] RUN apt-get update  && apt-get install -y --no-install-recommends iproute2  && rm -rf /var/lib/apt/lists/*
+#9 CACHED
+
+#10 [6/6] RUN chmod +x /usr/local/bin/entrypoint.sh
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:ac19cc252458fdc78d494b968ab08f4d07f38da6109746556185c57d728b5863 done
+#11 exporting config sha256:a080e5e42a3554a19a36b54fb1c085124e58e9a77b4e45e5328e025fbbd58275 done
+#11 exporting attestation manifest sha256:da3e263341177b097414b061685f1cabbaa7a00a6c229f1dd6df8232567e86d1 0.0s done
+#11 exporting manifest list sha256:5716cb5df07dde41c722cc10f5a2545593b96025fb75b1826410637ac9cc4212
+#11 exporting manifest list sha256:5716cb5df07dde41c722cc10f5a2545593b96025fb75b1826410637ac9cc4212 0.0s done
+#11 naming to docker.io/library/container_bootup_low:latest done
+#11 unpacking to docker.io/library/container_bootup_low:latest 0.0s done
+#11 DONE 0.2s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 09:58:14] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=1/1]
+[2026-04-29 09:58:14] [INFO] Running cb (runtime=runc)
+[2026-04-29 09:58:14] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runc
+-----------------------------------
+Run #1
+  Total wall-clock:    1420 ms
+  Runtime overhead:    1126 ms  (docker run → entrypoint)
+  Apache init:         64 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/runc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1420 ms
+Runtime overhead:            1126 ms
+Apache init:                 64 ms
+Unaccounted (overlap):       230 ms
+
+Full instrument data: ./cb_instrument/runc/
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 09:58:17] [INFO] [Runtime=crun] [Benchmark=cb] [Iteration=1/1]
+[2026-04-29 09:58:18] [INFO] Running cb (runtime=crun)
+[2026-04-29 09:58:18] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: crun
+-----------------------------------
+Run #1
+  Total wall-clock:    1427 ms
+  Runtime overhead:    1055 ms  (docker run → entrypoint)
+  Apache init:         59 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/crun/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1427 ms
+Runtime overhead:            1055 ms
+Apache init:                 59 ms
+Unaccounted (overlap):       313 ms
+
+Full instrument data: ./cb_instrument/crun/
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 09:58:22] [INFO] [Runtime=youki] [Benchmark=cb] [Iteration=1/1]
+[2026-04-29 09:58:22] [INFO] Running cb (runtime=youki)
+[2026-04-29 09:58:22] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: youki
+-----------------------------------
+Run #1
+  Total wall-clock:    1431 ms
+  Runtime overhead:    1104 ms  (docker run → entrypoint)
+  Apache init:         36 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/youki/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1431 ms
+Runtime overhead:            1104 ms
+Apache init:                 36 ms
+Unaccounted (overlap):       291 ms
+
+Full instrument data: ./cb_instrument/youki/
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 09:58:25] [INFO] [Runtime=runsc] [Benchmark=cb] [Iteration=1/1]
+[2026-04-29 09:58:25] [INFO] Running cb (runtime=runsc)
+[2026-04-29 09:58:25] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runsc
+-----------------------------------
+Run #1
+  Total wall-clock:    2061 ms
+  Runtime overhead:    0 ms  (docker run → entrypoint)
+  Apache init:         0 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/runsc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               2061 ms
+Runtime overhead:            0 ms
+Apache init:                 0 ms
+Unaccounted (overlap):       2061 ms
+
+Full instrument data: ./cb_instrument/runsc/
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 09:58:30] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=cb] [Iteration=1/1]
+[2026-04-29 09:58:30] [INFO] Running cb (runtime=io.containerd.kata.v2)
+[2026-04-29 09:58:30] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: io.containerd.kata.v2
+-----------------------------------
+Run #1
+  Total wall-clock:    15723 ms
+  Runtime overhead:    4912 ms  (docker run → entrypoint)
+  Apache init:         10283 ms        (entrypoint → port ready)
+  Events create→start: 5000 ms
+  Instrument dir:      ./cb_instrument/io.containerd.kata.v2/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               15723 ms
+Runtime overhead:            4912 ms
+Apache init:                 10283 ms
+Unaccounted (overlap):       528 ms
+
+Full instrument data: ./cb_instrument/io.containerd.kata.v2/
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

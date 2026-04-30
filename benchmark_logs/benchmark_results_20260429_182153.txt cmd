@@ -1,0 +1,1204 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 18:21:54] [INFO] Benchmark: s
+[2026-04-29 18:21:54] [INFO] Iterations: 3
+[2026-04-29 18:21:54] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 18:21:54] [INFO] Building s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 254B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:latest
+#2 DONE 2.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 21.09kB done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b
+#5 resolve docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b 0.0s done
+#5 DONE 0.1s
+
+#6 [2/7] RUN apt-get update
+#6 CACHED
+
+#7 [3/7] RUN apt-get install -y gcc
+#7 0.579 Reading package lists...
+#7 2.188 Building dependency tree...
+#7 2.700 Reading state information...
+#7 3.071 The following additional packages will be installed:
+#7 3.071   binutils binutils-common binutils-x86-64-linux-gnu cpp cpp-13
+#7 3.071   cpp-13-x86-64-linux-gnu cpp-x86-64-linux-gnu fontconfig-config
+#7 3.071   fonts-dejavu-core fonts-dejavu-mono gcc-13 gcc-13-base
+#7 3.073   gcc-13-x86-64-linux-gnu gcc-x86-64-linux-gnu libaom3 libasan8 libatomic1
+#7 3.073   libbinutils libbrotli1 libbsd0 libc-dev-bin libc-devtools libc6-dev libcc1-0
+#7 3.073   libcrypt-dev libctf-nobfd0 libctf0 libde265-0 libdeflate0 libexpat1
+#7 3.073   libfontconfig1 libfreetype6 libgcc-13-dev libgd3 libgomp1 libgprofng0
+#7 3.073   libheif-plugin-aomdec libheif-plugin-aomenc libheif-plugin-libde265 libheif1
+#7 3.073   libhwasan0 libisl23 libitm1 libjansson4 libjbig0 libjpeg-turbo8 libjpeg8
+#7 3.073   liblerc4 liblsan0 libmpc3 libmpfr6 libpng16-16t64 libquadmath0 libsframe1
+#7 3.073   libsharpyuv0 libtiff6 libtsan2 libubsan1 libwebp7 libx11-6 libx11-data
+#7 3.073   libxau6 libxcb1 libxdmcp6 libxpm4 linux-libc-dev manpages manpages-dev
+#7 3.073   rpcsvc-proto
+#7 3.075 Suggested packages:
+#7 3.075   binutils-doc gprofng-gui cpp-doc gcc-13-locales cpp-13-doc gcc-multilib make
+#7 3.075   autoconf automake libtool flex bison gdb gcc-doc gcc-13-multilib gcc-13-doc
+#7 3.075   gdb-x86-64-linux-gnu glibc-doc libgd-tools libheif-plugin-x265
+#7 3.075   libheif-plugin-ffmpegdec libheif-plugin-jpegdec libheif-plugin-jpegenc
+#7 3.075   libheif-plugin-j2kdec libheif-plugin-j2kenc libheif-plugin-rav1e
+#7 3.075   libheif-plugin-svtenc man-browser
+#7 3.208 The following NEW packages will be installed:
+#7 3.208   binutils binutils-common binutils-x86-64-linux-gnu cpp cpp-13
+#7 3.209   cpp-13-x86-64-linux-gnu cpp-x86-64-linux-gnu fontconfig-config
+#7 3.209   fonts-dejavu-core fonts-dejavu-mono gcc gcc-13 gcc-13-base
+#7 3.210   gcc-13-x86-64-linux-gnu gcc-x86-64-linux-gnu libaom3 libasan8 libatomic1
+#7 3.210   libbinutils libbrotli1 libbsd0 libc-dev-bin libc-devtools libc6-dev libcc1-0
+#7 3.210   libcrypt-dev libctf-nobfd0 libctf0 libde265-0 libdeflate0 libexpat1
+#7 3.211   libfontconfig1 libfreetype6 libgcc-13-dev libgd3 libgomp1 libgprofng0
+#7 3.211   libheif-plugin-aomdec libheif-plugin-aomenc libheif-plugin-libde265 libheif1
+#7 3.211   libhwasan0 libisl23 libitm1 libjansson4 libjbig0 libjpeg-turbo8 libjpeg8
+#7 3.212   liblerc4 liblsan0 libmpc3 libmpfr6 libpng16-16t64 libquadmath0 libsframe1
+#7 3.212   libsharpyuv0 libtiff6 libtsan2 libubsan1 libwebp7 libx11-6 libx11-data
+#7 3.214   libxau6 libxcb1 libxdmcp6 libxpm4 linux-libc-dev manpages manpages-dev
+#7 3.215   rpcsvc-proto
+#7 3.789 0 upgraded, 70 newly installed, 0 to remove and 1 not upgraded.
+#7 3.789 Need to get 65.0 MB of archives.
+#7 3.789 After this operation, 216 MB of additional disk space will be used.
+#7 3.789 Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbsd0 amd64 0.12.1-1build1.1 [41.2 kB]
+#7 4.365 Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libexpat1 amd64 2.6.1-2ubuntu0.4 [88.2 kB]
+#7 4.750 Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libjansson4 amd64 2.14-2build2 [32.8 kB]
+#7 4.851 Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpng16-16t64 amd64 1.6.43-5ubuntu0.5 [188 kB]
+#7 5.127 Get:5 http://archive.ubuntu.com/ubuntu noble/main amd64 libxau6 amd64 1:1.0.9-1build6 [7160 B]
+#7 5.135 Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu6 [10.3 kB]
+#7 5.146 Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libxcb1 amd64 1.15-1ubuntu2 [47.7 kB]
+#7 5.189 Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 libx11-data all 2:1.8.7-1build1 [115 kB]
+#7 5.269 Get:9 http://archive.ubuntu.com/ubuntu noble/main amd64 libx11-6 amd64 2:1.8.7-1build1 [650 kB]
+#7 5.539 Get:10 http://archive.ubuntu.com/ubuntu noble/main amd64 manpages all 6.7-2 [1384 kB]
+#7 5.796 Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils-common amd64 2.42-4ubuntu2.10 [240 kB]
+#7 5.825 Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libsframe1 amd64 2.42-4ubuntu2.10 [15.7 kB]
+#7 5.826 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbinutils amd64 2.42-4ubuntu2.10 [577 kB]
+#7 5.900 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libctf-nobfd0 amd64 2.42-4ubuntu2.10 [98.0 kB]
+#7 5.907 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libctf0 amd64 2.42-4ubuntu2.10 [94.5 kB]
+#7 5.916 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgprofng0 amd64 2.42-4ubuntu2.10 [849 kB]
+#7 6.003 Get:17 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils-x86-64-linux-gnu amd64 2.42-4ubuntu2.10 [2463 kB]
+#7 6.557 Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 binutils amd64 2.42-4ubuntu2.10 [18.2 kB]
+#7 6.557 Get:19 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13-base amd64 13.3.0-6ubuntu2~24.04.1 [51.6 kB]
+#7 6.558 Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libisl23 amd64 0.26-3build1.1 [680 kB]
+#7 6.570 Get:21 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmpfr6 amd64 4.2.1-1build1.1 [353 kB]
+#7 6.573 Get:22 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmpc3 amd64 1.3.1-1build1.1 [54.6 kB]
+#7 6.573 Get:23 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 cpp-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.1 [10.7 MB]
+#7 8.592 Get:24 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 cpp-13 amd64 13.3.0-6ubuntu2~24.04.1 [1042 B]
+#7 8.592 Get:25 http://archive.ubuntu.com/ubuntu noble/main amd64 cpp-x86-64-linux-gnu amd64 4:13.2.0-7ubuntu1 [5326 B]
+#7 8.623 Get:26 http://archive.ubuntu.com/ubuntu noble/main amd64 cpp amd64 4:13.2.0-7ubuntu1 [22.4 kB]
+#7 8.623 Get:27 http://archive.ubuntu.com/ubuntu noble/main amd64 fonts-dejavu-mono all 2.37-8 [502 kB]
+#7 8.627 Get:28 http://archive.ubuntu.com/ubuntu noble/main amd64 fonts-dejavu-core all 2.37-8 [835 kB]
+#7 8.698 Get:29 http://archive.ubuntu.com/ubuntu noble/main amd64 fontconfig-config amd64 2.15.0-1.1ubuntu2 [37.3 kB]
+#7 8.701 Get:30 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcc1-0 amd64 14.2.0-4ubuntu2~24.04.1 [48.0 kB]
+#7 8.703 Get:31 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgomp1 amd64 14.2.0-4ubuntu2~24.04.1 [148 kB]
+#7 8.706 Get:32 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libitm1 amd64 14.2.0-4ubuntu2~24.04.1 [29.7 kB]
+#7 8.820 Get:33 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libatomic1 amd64 14.2.0-4ubuntu2~24.04.1 [10.5 kB]
+#7 9.049 Get:34 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libasan8 amd64 14.2.0-4ubuntu2~24.04.1 [3027 kB]
+#7 9.548 Get:35 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblsan0 amd64 14.2.0-4ubuntu2~24.04.1 [1322 kB]
+#7 9.588 Get:36 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtsan2 amd64 14.2.0-4ubuntu2~24.04.1 [2772 kB]
+#7 10.30 Get:37 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libubsan1 amd64 14.2.0-4ubuntu2~24.04.1 [1184 kB]
+#7 10.39 Get:38 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libhwasan0 amd64 14.2.0-4ubuntu2~24.04.1 [1641 kB]
+#7 10.48 Get:39 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libquadmath0 amd64 14.2.0-4ubuntu2~24.04.1 [153 kB]
+#7 10.48 Get:40 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgcc-13-dev amd64 13.3.0-6ubuntu2~24.04.1 [2681 kB]
+#7 11.08 Get:41 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13-x86-64-linux-gnu amd64 13.3.0-6ubuntu2~24.04.1 [21.1 MB]
+#7 13.95 Get:42 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13 amd64 13.3.0-6ubuntu2~24.04.1 [494 kB]
+#7 14.01 Get:43 http://archive.ubuntu.com/ubuntu noble/main amd64 gcc-x86-64-linux-gnu amd64 4:13.2.0-7ubuntu1 [1212 B]
+#7 14.01 Get:44 http://archive.ubuntu.com/ubuntu noble/main amd64 gcc amd64 4:13.2.0-7ubuntu1 [5018 B]
+#7 14.01 Get:45 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libaom3 amd64 3.8.2-2ubuntu0.1 [1941 kB]
+#7 14.17 Get:46 http://archive.ubuntu.com/ubuntu noble/main amd64 libbrotli1 amd64 1.1.0-2build2 [331 kB]
+#7 14.19 Get:47 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc-dev-bin amd64 2.39-0ubuntu8.7 [20.4 kB]
+#7 14.19 Get:48 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libfreetype6 amd64 2.13.2+dfsg-1ubuntu0.1 [402 kB]
+#7 14.23 Get:49 http://archive.ubuntu.com/ubuntu noble/main amd64 libfontconfig1 amd64 2.15.0-1.1ubuntu2 [139 kB]
+#7 14.24 Get:50 http://archive.ubuntu.com/ubuntu noble/main amd64 libsharpyuv0 amd64 1.3.2-0.4build3 [15.8 kB]
+#7 14.24 Get:51 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libheif-plugin-aomdec amd64 1.17.6-1ubuntu4.2 [10.6 kB]
+#7 14.52 Get:52 http://archive.ubuntu.com/ubuntu noble/main amd64 libde265-0 amd64 1.0.15-1build3 [166 kB]
+#7 14.53 Get:53 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libheif-plugin-libde265 amd64 1.17.6-1ubuntu4.2 [8174 B]
+#7 14.53 Get:54 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libheif1 amd64 1.17.6-1ubuntu4.2 [276 kB]
+#7 14.56 Get:55 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg-turbo8 amd64 2.1.5-2ubuntu2 [150 kB]
+#7 14.78 Get:56 http://archive.ubuntu.com/ubuntu noble/main amd64 libjpeg8 amd64 8c-2ubuntu11 [2148 B]
+#7 14.78 Get:57 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libdeflate0 amd64 1.19-1build1.1 [43.9 kB]
+#7 14.78 Get:58 http://archive.ubuntu.com/ubuntu noble/main amd64 libjbig0 amd64 2.1-6.1ubuntu2 [29.7 kB]
+#7 14.78 Get:59 http://archive.ubuntu.com/ubuntu noble/main amd64 liblerc4 amd64 4.0.0+ds-4ubuntu2 [179 kB]
+#7 14.81 Get:60 http://archive.ubuntu.com/ubuntu noble/main amd64 libwebp7 amd64 1.3.2-0.4build3 [230 kB]
+#7 14.85 Get:61 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libtiff6 amd64 4.5.1+git230720-4ubuntu2.5 [200 kB]
+#7 15.04 Get:62 http://archive.ubuntu.com/ubuntu noble/main amd64 libxpm4 amd64 1:3.5.17-1build2 [36.5 kB]
+#7 15.04 Get:63 http://archive.ubuntu.com/ubuntu noble/main amd64 libgd3 amd64 2.3.3-9ubuntu5 [128 kB]
+#7 15.05 Get:64 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc-devtools amd64 2.39-0ubuntu8.7 [29.3 kB]
+#7 15.06 Get:65 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 linux-libc-dev amd64 6.8.0-110.110 [1587 kB]
+#7 15.53 Get:66 http://archive.ubuntu.com/ubuntu noble/main amd64 libcrypt-dev amd64 1:4.4.36-4build1 [112 kB]
+#7 15.53 Get:67 http://archive.ubuntu.com/ubuntu noble/main amd64 rpcsvc-proto amd64 1.4.2-0ubuntu7 [67.4 kB]
+#7 15.53 Get:68 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-dev amd64 2.39-0ubuntu8.7 [2124 kB]
+#7 15.77 Get:69 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libheif-plugin-aomenc amd64 1.17.6-1ubuntu4.2 [14.7 kB]
+#7 15.77 Get:70 http://archive.ubuntu.com/ubuntu noble/main amd64 manpages-dev all 6.7-2 [2013 kB]
+#7 16.69 debconf: delaying package configuration, since apt-utils is not installed
+#7 16.76 Fetched 65.0 MB in 13s (4918 kB/s)
+#7 16.81 Selecting previously unselected package libbsd0:amd64.
+#7 16.81 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4381 files and directories currently installed.)
+#7 16.83 Preparing to unpack .../00-libbsd0_0.12.1-1build1.1_amd64.deb ...
+#7 16.84 Unpacking libbsd0:amd64 (0.12.1-1build1.1) ...
+#7 16.89 Selecting previously unselected package libexpat1:amd64.
+#7 16.90 Preparing to unpack .../01-libexpat1_2.6.1-2ubuntu0.4_amd64.deb ...
+#7 16.90 Unpacking libexpat1:amd64 (2.6.1-2ubuntu0.4) ...
+#7 16.95 Selecting previously unselected package libjansson4:amd64.
+#7 16.95 Preparing to unpack .../02-libjansson4_2.14-2build2_amd64.deb ...
+#7 16.95 Unpacking libjansson4:amd64 (2.14-2build2) ...
+#7 17.00 Selecting previously unselected package libpng16-16t64:amd64.
+#7 17.00 Preparing to unpack .../03-libpng16-16t64_1.6.43-5ubuntu0.5_amd64.deb ...
+#7 17.00 Unpacking libpng16-16t64:amd64 (1.6.43-5ubuntu0.5) ...
+#7 17.05 Selecting previously unselected package libxau6:amd64.
+#7 17.05 Preparing to unpack .../04-libxau6_1%3a1.0.9-1build6_amd64.deb ...
+#7 17.06 Unpacking libxau6:amd64 (1:1.0.9-1build6) ...
+#7 17.10 Selecting previously unselected package libxdmcp6:amd64.
+#7 17.10 Preparing to unpack .../05-libxdmcp6_1%3a1.1.3-0ubuntu6_amd64.deb ...
+#7 17.10 Unpacking libxdmcp6:amd64 (1:1.1.3-0ubuntu6) ...
+#7 17.16 Selecting previously unselected package libxcb1:amd64.
+#7 17.16 Preparing to unpack .../06-libxcb1_1.15-1ubuntu2_amd64.deb ...
+#7 17.16 Unpacking libxcb1:amd64 (1.15-1ubuntu2) ...
+#7 17.21 Selecting previously unselected package libx11-data.
+#7 17.21 Preparing to unpack .../07-libx11-data_2%3a1.8.7-1build1_all.deb ...
+#7 17.21 Unpacking libx11-data (2:1.8.7-1build1) ...
+#7 17.33 Selecting previously unselected package libx11-6:amd64.
+#7 17.33 Preparing to unpack .../08-libx11-6_2%3a1.8.7-1build1_amd64.deb ...
+#7 17.34 Unpacking libx11-6:amd64 (2:1.8.7-1build1) ...
+#7 17.39 Selecting previously unselected package manpages.
+#7 17.39 Preparing to unpack .../09-manpages_6.7-2_all.deb ...
+#7 17.39 Unpacking manpages (6.7-2) ...
+#7 17.45 Selecting previously unselected package binutils-common:amd64.
+#7 17.46 Preparing to unpack .../10-binutils-common_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.46 Unpacking binutils-common:amd64 (2.42-4ubuntu2.10) ...
+#7 17.50 Selecting previously unselected package libsframe1:amd64.
+#7 17.50 Preparing to unpack .../11-libsframe1_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.51 Unpacking libsframe1:amd64 (2.42-4ubuntu2.10) ...
+#7 17.55 Selecting previously unselected package libbinutils:amd64.
+#7 17.55 Preparing to unpack .../12-libbinutils_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.55 Unpacking libbinutils:amd64 (2.42-4ubuntu2.10) ...
+#7 17.61 Selecting previously unselected package libctf-nobfd0:amd64.
+#7 17.61 Preparing to unpack .../13-libctf-nobfd0_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.61 Unpacking libctf-nobfd0:amd64 (2.42-4ubuntu2.10) ...
+#7 17.65 Selecting previously unselected package libctf0:amd64.
+#7 17.65 Preparing to unpack .../14-libctf0_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.65 Unpacking libctf0:amd64 (2.42-4ubuntu2.10) ...
+#7 17.71 Selecting previously unselected package libgprofng0:amd64.
+#7 17.71 Preparing to unpack .../15-libgprofng0_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.71 Unpacking libgprofng0:amd64 (2.42-4ubuntu2.10) ...
+#7 17.78 Selecting previously unselected package binutils-x86-64-linux-gnu.
+#7 17.78 Preparing to unpack .../16-binutils-x86-64-linux-gnu_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.78 Unpacking binutils-x86-64-linux-gnu (2.42-4ubuntu2.10) ...
+#7 17.92 Selecting previously unselected package binutils.
+#7 17.92 Preparing to unpack .../17-binutils_2.42-4ubuntu2.10_amd64.deb ...
+#7 17.92 Unpacking binutils (2.42-4ubuntu2.10) ...
+#7 17.98 Selecting previously unselected package gcc-13-base:amd64.
+#7 17.98 Preparing to unpack .../18-gcc-13-base_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#7 17.99 Unpacking gcc-13-base:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+#7 18.05 Selecting previously unselected package libisl23:amd64.
+#7 18.05 Preparing to unpack .../19-libisl23_0.26-3build1.1_amd64.deb ...
+#7 18.06 Unpacking libisl23:amd64 (0.26-3build1.1) ...
+#7 18.12 Selecting previously unselected package libmpfr6:amd64.
+#7 18.12 Preparing to unpack .../20-libmpfr6_4.2.1-1build1.1_amd64.deb ...
+#7 18.12 Unpacking libmpfr6:amd64 (4.2.1-1build1.1) ...
+#7 18.16 Selecting previously unselected package libmpc3:amd64.
+#7 18.16 Preparing to unpack .../21-libmpc3_1.3.1-1build1.1_amd64.deb ...
+#7 18.18 Unpacking libmpc3:amd64 (1.3.1-1build1.1) ...
+#7 18.22 Selecting previously unselected package cpp-13-x86-64-linux-gnu.
+#7 18.22 Preparing to unpack .../22-cpp-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#7 18.22 Unpacking cpp-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+#7 18.45 Selecting previously unselected package cpp-13.
+#7 18.45 Preparing to unpack .../23-cpp-13_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#7 18.46 Unpacking cpp-13 (13.3.0-6ubuntu2~24.04.1) ...
+#7 18.51 Selecting previously unselected package cpp-x86-64-linux-gnu.
+#7 18.51 Preparing to unpack .../24-cpp-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+#7 18.51 Unpacking cpp-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+#7 18.54 Selecting previously unselected package cpp.
+#7 18.54 Preparing to unpack .../25-cpp_4%3a13.2.0-7ubuntu1_amd64.deb ...
+#7 18.56 Unpacking cpp (4:13.2.0-7ubuntu1) ...
+#7 18.59 Selecting previously unselected package fonts-dejavu-mono.
+#7 18.59 Preparing to unpack .../26-fonts-dejavu-mono_2.37-8_all.deb ...
+#7 18.61 Unpacking fonts-dejavu-mono (2.37-8) ...
+#7 18.66 Selecting previously unselected package fonts-dejavu-core.
+#7 18.67 Preparing to unpack .../27-fonts-dejavu-core_2.37-8_all.deb ...
+#7 18.70 Unpacking fonts-dejavu-core (2.37-8) ...
+#7 18.75 Selecting previously unselected package fontconfig-config.
+#7 18.75 Preparing to unpack .../28-fontconfig-config_2.15.0-1.1ubuntu2_amd64.deb ...
+#7 18.99 Unpacking fontconfig-config (2.15.0-1.1ubuntu2) ...
+#7 19.07 Selecting previously unselected package libcc1-0:amd64.
+#7 19.08 Preparing to unpack .../29-libcc1-0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.08 Unpacking libcc1-0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.15 Selecting previously unselected package libgomp1:amd64.
+#7 19.15 Preparing to unpack .../30-libgomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.16 Unpacking libgomp1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.31 Selecting previously unselected package libitm1:amd64.
+#7 19.31 Preparing to unpack .../31-libitm1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.32 Unpacking libitm1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.45 Selecting previously unselected package libatomic1:amd64.
+#7 19.46 Preparing to unpack .../32-libatomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.47 Unpacking libatomic1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.52 Selecting previously unselected package libasan8:amd64.
+#7 19.53 Preparing to unpack .../33-libasan8_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.53 Unpacking libasan8:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.65 Selecting previously unselected package liblsan0:amd64.
+#7 19.65 Preparing to unpack .../34-liblsan0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.66 Unpacking liblsan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.73 Selecting previously unselected package libtsan2:amd64.
+#7 19.73 Preparing to unpack .../35-libtsan2_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.74 Unpacking libtsan2:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.86 Selecting previously unselected package libubsan1:amd64.
+#7 19.87 Preparing to unpack .../36-libubsan1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.87 Unpacking libubsan1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 19.98 Selecting previously unselected package libhwasan0:amd64.
+#7 19.98 Preparing to unpack .../37-libhwasan0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 19.99 Unpacking libhwasan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 20.12 Selecting previously unselected package libquadmath0:amd64.
+#7 20.12 Preparing to unpack .../38-libquadmath0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#7 20.12 Unpacking libquadmath0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 20.24 Selecting previously unselected package libgcc-13-dev:amd64.
+#7 20.24 Preparing to unpack .../39-libgcc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#7 20.24 Unpacking libgcc-13-dev:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+#7 20.42 Selecting previously unselected package gcc-13-x86-64-linux-gnu.
+#7 20.43 Preparing to unpack .../40-gcc-13-x86-64-linux-gnu_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#7 20.43 Unpacking gcc-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+#7 20.93 Selecting previously unselected package gcc-13.
+#7 20.93 Preparing to unpack .../41-gcc-13_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#7 20.93 Unpacking gcc-13 (13.3.0-6ubuntu2~24.04.1) ...
+#7 20.98 Selecting previously unselected package gcc-x86-64-linux-gnu.
+#7 20.98 Preparing to unpack .../42-gcc-x86-64-linux-gnu_4%3a13.2.0-7ubuntu1_amd64.deb ...
+#7 20.98 Unpacking gcc-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+#7 21.02 Selecting previously unselected package gcc.
+#7 21.02 Preparing to unpack .../43-gcc_4%3a13.2.0-7ubuntu1_amd64.deb ...
+#7 21.02 Unpacking gcc (4:13.2.0-7ubuntu1) ...
+#7 21.08 Selecting previously unselected package libaom3:amd64.
+#7 21.08 Preparing to unpack .../44-libaom3_3.8.2-2ubuntu0.1_amd64.deb ...
+#7 21.08 Unpacking libaom3:amd64 (3.8.2-2ubuntu0.1) ...
+#7 21.17 Selecting previously unselected package libbrotli1:amd64.
+#7 21.17 Preparing to unpack .../45-libbrotli1_1.1.0-2build2_amd64.deb ...
+#7 21.18 Unpacking libbrotli1:amd64 (1.1.0-2build2) ...
+#7 21.23 Selecting previously unselected package libc-dev-bin.
+#7 21.23 Preparing to unpack .../46-libc-dev-bin_2.39-0ubuntu8.7_amd64.deb ...
+#7 21.24 Unpacking libc-dev-bin (2.39-0ubuntu8.7) ...
+#7 21.29 Selecting previously unselected package libfreetype6:amd64.
+#7 21.29 Preparing to unpack .../47-libfreetype6_2.13.2+dfsg-1ubuntu0.1_amd64.deb ...
+#7 21.30 Unpacking libfreetype6:amd64 (2.13.2+dfsg-1ubuntu0.1) ...
+#7 21.35 Selecting previously unselected package libfontconfig1:amd64.
+#7 21.35 Preparing to unpack .../48-libfontconfig1_2.15.0-1.1ubuntu2_amd64.deb ...
+#7 21.35 Unpacking libfontconfig1:amd64 (2.15.0-1.1ubuntu2) ...
+#7 21.40 Selecting previously unselected package libsharpyuv0:amd64.
+#7 21.40 Preparing to unpack .../49-libsharpyuv0_1.3.2-0.4build3_amd64.deb ...
+#7 21.41 Unpacking libsharpyuv0:amd64 (1.3.2-0.4build3) ...
+#7 21.45 Selecting previously unselected package libheif-plugin-aomdec:amd64.
+#7 21.45 Preparing to unpack .../50-libheif-plugin-aomdec_1.17.6-1ubuntu4.2_amd64.deb ...
+#7 21.46 Unpacking libheif-plugin-aomdec:amd64 (1.17.6-1ubuntu4.2) ...
+#7 21.51 Selecting previously unselected package libde265-0:amd64.
+#7 21.51 Preparing to unpack .../51-libde265-0_1.0.15-1build3_amd64.deb ...
+#7 21.52 Unpacking libde265-0:amd64 (1.0.15-1build3) ...
+#7 21.57 Selecting previously unselected package libheif-plugin-libde265:amd64.
+#7 21.57 Preparing to unpack .../52-libheif-plugin-libde265_1.17.6-1ubuntu4.2_amd64.deb ...
+#7 21.57 Unpacking libheif-plugin-libde265:amd64 (1.17.6-1ubuntu4.2) ...
+#7 21.61 Selecting previously unselected package libheif1:amd64.
+#7 21.61 Preparing to unpack .../53-libheif1_1.17.6-1ubuntu4.2_amd64.deb ...
+#7 21.62 Unpacking libheif1:amd64 (1.17.6-1ubuntu4.2) ...
+#7 21.68 Selecting previously unselected package libjpeg-turbo8:amd64.
+#7 21.68 Preparing to unpack .../54-libjpeg-turbo8_2.1.5-2ubuntu2_amd64.deb ...
+#7 21.69 Unpacking libjpeg-turbo8:amd64 (2.1.5-2ubuntu2) ...
+#7 21.72 Selecting previously unselected package libjpeg8:amd64.
+#7 21.72 Preparing to unpack .../55-libjpeg8_8c-2ubuntu11_amd64.deb ...
+#7 21.73 Unpacking libjpeg8:amd64 (8c-2ubuntu11) ...
+#7 21.77 Selecting previously unselected package libdeflate0:amd64.
+#7 21.78 Preparing to unpack .../56-libdeflate0_1.19-1build1.1_amd64.deb ...
+#7 21.78 Unpacking libdeflate0:amd64 (1.19-1build1.1) ...
+#7 21.83 Selecting previously unselected package libjbig0:amd64.
+#7 21.83 Preparing to unpack .../57-libjbig0_2.1-6.1ubuntu2_amd64.deb ...
+#7 21.83 Unpacking libjbig0:amd64 (2.1-6.1ubuntu2) ...
+#7 21.87 Selecting previously unselected package liblerc4:amd64.
+#7 21.88 Preparing to unpack .../58-liblerc4_4.0.0+ds-4ubuntu2_amd64.deb ...
+#7 21.89 Unpacking liblerc4:amd64 (4.0.0+ds-4ubuntu2) ...
+#7 21.93 Selecting previously unselected package libwebp7:amd64.
+#7 21.93 Preparing to unpack .../59-libwebp7_1.3.2-0.4build3_amd64.deb ...
+#7 21.93 Unpacking libwebp7:amd64 (1.3.2-0.4build3) ...
+#7 21.98 Selecting previously unselected package libtiff6:amd64.
+#7 21.98 Preparing to unpack .../60-libtiff6_4.5.1+git230720-4ubuntu2.5_amd64.deb ...
+#7 21.99 Unpacking libtiff6:amd64 (4.5.1+git230720-4ubuntu2.5) ...
+#7 22.04 Selecting previously unselected package libxpm4:amd64.
+#7 22.04 Preparing to unpack .../61-libxpm4_1%3a3.5.17-1build2_amd64.deb ...
+#7 22.04 Unpacking libxpm4:amd64 (1:3.5.17-1build2) ...
+#7 22.08 Selecting previously unselected package libgd3:amd64.
+#7 22.08 Preparing to unpack .../62-libgd3_2.3.3-9ubuntu5_amd64.deb ...
+#7 22.08 Unpacking libgd3:amd64 (2.3.3-9ubuntu5) ...
+#7 22.12 Selecting previously unselected package libc-devtools.
+#7 22.12 Preparing to unpack .../63-libc-devtools_2.39-0ubuntu8.7_amd64.deb ...
+#7 22.13 Unpacking libc-devtools (2.39-0ubuntu8.7) ...
+#7 22.16 Selecting previously unselected package linux-libc-dev:amd64.
+#7 22.16 Preparing to unpack .../64-linux-libc-dev_6.8.0-110.110_amd64.deb ...
+#7 22.16 Unpacking linux-libc-dev:amd64 (6.8.0-110.110) ...
+#7 22.40 Selecting previously unselected package libcrypt-dev:amd64.
+#7 22.41 Preparing to unpack .../65-libcrypt-dev_1%3a4.4.36-4build1_amd64.deb ...
+#7 22.42 Unpacking libcrypt-dev:amd64 (1:4.4.36-4build1) ...
+#7 22.45 Selecting previously unselected package rpcsvc-proto.
+#7 22.45 Preparing to unpack .../66-rpcsvc-proto_1.4.2-0ubuntu7_amd64.deb ...
+#7 22.46 Unpacking rpcsvc-proto (1.4.2-0ubuntu7) ...
+#7 22.50 Selecting previously unselected package libc6-dev:amd64.
+#7 22.50 Preparing to unpack .../67-libc6-dev_2.39-0ubuntu8.7_amd64.deb ...
+#7 22.50 Unpacking libc6-dev:amd64 (2.39-0ubuntu8.7) ...
+#7 22.69 Selecting previously unselected package libheif-plugin-aomenc:amd64.
+#7 22.69 Preparing to unpack .../68-libheif-plugin-aomenc_1.17.6-1ubuntu4.2_amd64.deb ...
+#7 22.70 Unpacking libheif-plugin-aomenc:amd64 (1.17.6-1ubuntu4.2) ...
+#7 22.74 Selecting previously unselected package manpages-dev.
+#7 22.74 Preparing to unpack .../69-manpages-dev_6.7-2_all.deb ...
+#7 22.75 Unpacking manpages-dev (6.7-2) ...
+#7 22.88 Setting up libexpat1:amd64 (2.6.1-2ubuntu0.4) ...
+#7 22.89 Setting up libsharpyuv0:amd64 (1.3.2-0.4build3) ...
+#7 22.91 Setting up libaom3:amd64 (3.8.2-2ubuntu0.1) ...
+#7 22.92 Setting up libxau6:amd64 (1:1.0.9-1build6) ...
+#7 22.93 Setting up liblerc4:amd64 (4.0.0+ds-4ubuntu2) ...
+#7 22.94 Setting up manpages (6.7-2) ...
+#7 22.96 Setting up libbrotli1:amd64 (1.1.0-2build2) ...
+#7 22.97 Setting up binutils-common:amd64 (2.42-4ubuntu2.10) ...
+#7 22.98 Setting up libdeflate0:amd64 (1.19-1build1.1) ...
+#7 22.99 Setting up linux-libc-dev:amd64 (6.8.0-110.110) ...
+#7 23.00 Setting up libctf-nobfd0:amd64 (2.42-4ubuntu2.10) ...
+#7 23.02 Setting up libgomp1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.03 Setting up libjbig0:amd64 (2.1-6.1ubuntu2) ...
+#7 23.04 Setting up libsframe1:amd64 (2.42-4ubuntu2.10) ...
+#7 23.04 Setting up libjansson4:amd64 (2.14-2build2) ...
+#7 23.05 Setting up rpcsvc-proto (1.4.2-0ubuntu7) ...
+#7 23.06 Setting up gcc-13-base:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+#7 23.07 Setting up libx11-data (2:1.8.7-1build1) ...
+#7 23.08 Setting up libmpfr6:amd64 (4.2.1-1build1.1) ...
+#7 23.09 Setting up libquadmath0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.09 Setting up fonts-dejavu-mono (2.37-8) ...
+#7 23.12 Setting up libpng16-16t64:amd64 (1.6.43-5ubuntu0.5) ...
+#7 23.15 Setting up libmpc3:amd64 (1.3.1-1build1.1) ...
+#7 23.16 Setting up libatomic1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.17 Setting up fonts-dejavu-core (2.37-8) ...
+#7 23.22 Setting up libjpeg-turbo8:amd64 (2.1.5-2ubuntu2) ...
+#7 23.24 Setting up libwebp7:amd64 (1.3.2-0.4build3) ...
+#7 23.25 Setting up libubsan1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.26 Setting up libhwasan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.27 Setting up libcrypt-dev:amd64 (1:4.4.36-4build1) ...
+#7 23.29 Setting up libasan8:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.31 Setting up libtsan2:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.32 Setting up libbinutils:amd64 (2.42-4ubuntu2.10) ...
+#7 23.32 Setting up libisl23:amd64 (0.26-3build1.1) ...
+#7 23.33 Setting up libde265-0:amd64 (1.0.15-1build3) ...
+#7 23.37 Setting up libc-dev-bin (2.39-0ubuntu8.7) ...
+#7 23.39 Setting up libbsd0:amd64 (0.12.1-1build1.1) ...
+#7 23.41 Setting up libcc1-0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.42 Setting up liblsan0:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.44 Setting up libitm1:amd64 (14.2.0-4ubuntu2~24.04.1) ...
+#7 23.45 Setting up libctf0:amd64 (2.42-4ubuntu2.10) ...
+#7 23.47 Setting up libjpeg8:amd64 (8c-2ubuntu11) ...
+#7 23.48 Setting up manpages-dev (6.7-2) ...
+#7 23.49 Setting up libxdmcp6:amd64 (1:1.1.3-0ubuntu6) ...
+#7 23.50 Setting up libxcb1:amd64 (1.15-1ubuntu2) ...
+#7 23.51 Setting up cpp-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+#7 23.53 Setting up fontconfig-config (2.15.0-1.1ubuntu2) ...
+#7 23.77 Setting up libgprofng0:amd64 (2.42-4ubuntu2.10) ...
+#7 23.79 Setting up libfreetype6:amd64 (2.13.2+dfsg-1ubuntu0.1) ...
+#7 23.81 Setting up libgcc-13-dev:amd64 (13.3.0-6ubuntu2~24.04.1) ...
+#7 23.82 Setting up libtiff6:amd64 (4.5.1+git230720-4ubuntu2.5) ...
+#7 23.83 Setting up libc6-dev:amd64 (2.39-0ubuntu8.7) ...
+#7 23.83 Setting up libx11-6:amd64 (2:1.8.7-1build1) ...
+#7 23.84 Setting up libfontconfig1:amd64 (2.15.0-1.1ubuntu2) ...
+#7 23.85 Setting up binutils-x86-64-linux-gnu (2.42-4ubuntu2.10) ...
+#7 23.86 Setting up cpp-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+#7 23.87 Setting up libxpm4:amd64 (1:3.5.17-1build2) ...
+#7 23.88 Setting up cpp-13 (13.3.0-6ubuntu2~24.04.1) ...
+#7 23.89 Setting up gcc-13-x86-64-linux-gnu (13.3.0-6ubuntu2~24.04.1) ...
+#7 23.90 Setting up binutils (2.42-4ubuntu2.10) ...
+#7 23.92 Setting up gcc-13 (13.3.0-6ubuntu2~24.04.1) ...
+#7 23.93 Setting up cpp (4:13.2.0-7ubuntu1) ...
+#7 23.95 Setting up gcc-x86-64-linux-gnu (4:13.2.0-7ubuntu1) ...
+#7 23.96 Setting up gcc (4:13.2.0-7ubuntu1) ...
+#7 23.98 Setting up libheif-plugin-aomdec:amd64 (1.17.6-1ubuntu4.2) ...
+#7 23.99 Setting up libheif1:amd64 (1.17.6-1ubuntu4.2) ...
+#7 24.00 Setting up libgd3:amd64 (2.3.3-9ubuntu5) ...
+#7 24.01 Setting up libc-devtools (2.39-0ubuntu8.7) ...
+#7 24.02 Setting up libheif-plugin-libde265:amd64 (1.17.6-1ubuntu4.2) ...
+#7 24.03 Setting up libheif-plugin-aomenc:amd64 (1.17.6-1ubuntu4.2) ...
+#7 24.04 Processing triggers for libc-bin (2.39-0ubuntu8.7) ...
+#7 DONE 24.7s
+
+#8 [4/7] RUN apt-get update
+#8 0.871 Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+#8 0.871 Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+#8 1.031 Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+#8 1.861 Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+#8 1.923 Get:5 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1498 kB]
+#8 2.193 Get:6 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [54.1 kB]
+#8 2.253 Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [2355 kB]
+#8 3.899 Get:8 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1985 kB]
+#8 4.577 Get:9 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [3737 kB]
+#8 6.272 Get:10 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2142 kB]
+#8 6.991 Fetched 12.1 MB in 7s (1716 kB/s)
+#8 6.991 Reading package lists...
+#8 DONE 8.5s
+
+#9 [5/7] RUN apt-get install -y gcc-multilib
+#9 0.368 Reading package lists...
+#9 1.769 Building dependency tree...
+#9 2.081 Reading state information...
+#9 2.413 The following additional packages will be installed:
+#9 2.413   gcc-13-multilib lib32asan8 lib32atomic1 lib32gcc-13-dev lib32gcc-s1
+#9 2.413   lib32gomp1 lib32itm1 lib32quadmath0 lib32stdc++6 lib32ubsan1 libc6-dev-i386
+#9 2.414   libc6-dev-x32 libc6-i386 libc6-x32 libx32asan8 libx32atomic1
+#9 2.414   libx32gcc-13-dev libx32gcc-s1 libx32gomp1 libx32itm1 libx32quadmath0
+#9 2.414   libx32stdc++6 libx32ubsan1
+#9 2.497 The following NEW packages will be installed:
+#9 2.497   gcc-13-multilib gcc-multilib lib32asan8 lib32atomic1 lib32gcc-13-dev
+#9 2.497   lib32gcc-s1 lib32gomp1 lib32itm1 lib32quadmath0 lib32stdc++6 lib32ubsan1
+#9 2.498   libc6-dev-i386 libc6-dev-x32 libc6-i386 libc6-x32 libx32asan8 libx32atomic1
+#9 2.498   libx32gcc-13-dev libx32gcc-s1 libx32gomp1 libx32itm1 libx32quadmath0
+#9 2.499   libx32stdc++6 libx32ubsan1
+#9 2.939 0 upgraded, 24 newly installed, 0 to remove and 1 not upgraded.
+#9 2.939 Need to get 24.0 MB of archives.
+#9 2.939 After this operation, 90.6 MB of additional disk space will be used.
+#9 2.939 Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-i386 amd64 2.39-0ubuntu8.7 [2788 kB]
+#9 4.676 Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-dev-i386 amd64 2.39-0ubuntu8.7 [1447 kB]
+#9 5.321 Get:3 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-x32 amd64 2.39-0ubuntu8.7 [2914 kB]
+#9 5.682 Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libc6-dev-x32 amd64 2.39-0ubuntu8.7 [1637 kB]
+#9 5.880 Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32gcc-s1 amd64 14.2.0-4ubuntu2~24.04.1 [92.3 kB]
+#9 5.891 Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32gcc-s1 amd64 14.2.0-4ubuntu2~24.04.1 [78.5 kB]
+#9 5.903 Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32gomp1 amd64 14.2.0-4ubuntu2~24.04.1 [141 kB]
+#9 5.917 Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32gomp1 amd64 14.2.0-4ubuntu2~24.04.1 [144 kB]
+#9 5.945 Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32itm1 amd64 14.2.0-4ubuntu2~24.04.1 [29.5 kB]
+#9 5.948 Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32itm1 amd64 14.2.0-4ubuntu2~24.04.1 [29.8 kB]
+#9 5.954 Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32atomic1 amd64 14.2.0-4ubuntu2~24.04.1 [8594 B]
+#9 5.957 Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32atomic1 amd64 14.2.0-4ubuntu2~24.04.1 [10.3 kB]
+#9 5.958 Get:13 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32asan8 amd64 14.2.0-4ubuntu2~24.04.1 [2880 kB]
+#9 6.307 Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32asan8 amd64 14.2.0-4ubuntu2~24.04.1 [2893 kB]
+#9 6.643 Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32stdc++6 amd64 14.2.0-4ubuntu2~24.04.1 [814 kB]
+#9 6.740 Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32ubsan1 amd64 14.2.0-4ubuntu2~24.04.1 [1150 kB]
+#9 7.449 Get:17 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32stdc++6 amd64 14.2.0-4ubuntu2~24.04.1 [778 kB]
+#9 7.605 Get:18 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32ubsan1 amd64 14.2.0-4ubuntu2~24.04.1 [1169 kB]
+#9 7.741 Get:19 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32quadmath0 amd64 14.2.0-4ubuntu2~24.04.1 [227 kB]
+#9 7.770 Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32quadmath0 amd64 14.2.0-4ubuntu2~24.04.1 [157 kB]
+#9 7.788 Get:21 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 lib32gcc-13-dev amd64 13.3.0-6ubuntu2~24.04.1 [2380 kB]
+#9 8.062 Get:22 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libx32gcc-13-dev amd64 13.3.0-6ubuntu2~24.04.1 [2190 kB]
+#9 8.321 Get:23 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 gcc-13-multilib amd64 13.3.0-6ubuntu2~24.04.1 [880 B]
+#9 8.321 Get:24 http://archive.ubuntu.com/ubuntu noble/main amd64 gcc-multilib amd64 4:13.2.0-7ubuntu1 [1474 B]
+#9 8.503 debconf: delaying package configuration, since apt-utils is not installed
+#9 8.567 Fetched 24.0 MB in 6s (4132 kB/s)
+#9 8.626 Selecting previously unselected package libc6-i386.
+#9 8.626 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 9878 files and directories currently installed.)
+#9 8.651 Preparing to unpack .../00-libc6-i386_2.39-0ubuntu8.7_amd64.deb ...
+#9 8.667 Unpacking libc6-i386 (2.39-0ubuntu8.7) ...
+#9 8.802 Selecting previously unselected package libc6-dev-i386.
+#9 8.805 Preparing to unpack .../01-libc6-dev-i386_2.39-0ubuntu8.7_amd64.deb ...
+#9 8.809 Unpacking libc6-dev-i386 (2.39-0ubuntu8.7) ...
+#9 8.914 Selecting previously unselected package libc6-x32.
+#9 8.917 Preparing to unpack .../02-libc6-x32_2.39-0ubuntu8.7_amd64.deb ...
+#9 8.922 Unpacking libc6-x32 (2.39-0ubuntu8.7) ...
+#9 9.061 Selecting previously unselected package libc6-dev-x32.
+#9 9.063 Preparing to unpack .../03-libc6-dev-x32_2.39-0ubuntu8.7_amd64.deb ...
+#9 9.066 Unpacking libc6-dev-x32 (2.39-0ubuntu8.7) ...
+#9 9.156 Selecting previously unselected package lib32gcc-s1.
+#9 9.158 Preparing to unpack .../04-lib32gcc-s1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.161 Unpacking lib32gcc-s1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.200 Selecting previously unselected package libx32gcc-s1.
+#9 9.202 Preparing to unpack .../05-libx32gcc-s1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.204 Unpacking libx32gcc-s1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.238 Selecting previously unselected package lib32gomp1.
+#9 9.240 Preparing to unpack .../06-lib32gomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.245 Unpacking lib32gomp1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.286 Selecting previously unselected package libx32gomp1.
+#9 9.288 Preparing to unpack .../07-libx32gomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.297 Unpacking libx32gomp1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.341 Selecting previously unselected package lib32itm1.
+#9 9.343 Preparing to unpack .../08-lib32itm1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.347 Unpacking lib32itm1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.379 Selecting previously unselected package libx32itm1.
+#9 9.381 Preparing to unpack .../09-libx32itm1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.384 Unpacking libx32itm1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.416 Selecting previously unselected package lib32atomic1.
+#9 9.418 Preparing to unpack .../10-lib32atomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.422 Unpacking lib32atomic1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.457 Selecting previously unselected package libx32atomic1.
+#9 9.459 Preparing to unpack .../11-libx32atomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.462 Unpacking libx32atomic1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.505 Selecting previously unselected package lib32asan8.
+#9 9.507 Preparing to unpack .../12-lib32asan8_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.510 Unpacking lib32asan8 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.602 Selecting previously unselected package libx32asan8.
+#9 9.605 Preparing to unpack .../13-libx32asan8_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.609 Unpacking libx32asan8 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.712 Selecting previously unselected package lib32stdc++6.
+#9 9.715 Preparing to unpack .../14-lib32stdc++6_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.719 Unpacking lib32stdc++6 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.768 Selecting previously unselected package lib32ubsan1.
+#9 9.770 Preparing to unpack .../15-lib32ubsan1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.773 Unpacking lib32ubsan1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.831 Selecting previously unselected package libx32stdc++6.
+#9 9.833 Preparing to unpack .../16-libx32stdc++6_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.837 Unpacking libx32stdc++6 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.894 Selecting previously unselected package libx32ubsan1.
+#9 9.896 Preparing to unpack .../17-libx32ubsan1_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.901 Unpacking libx32ubsan1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.953 Selecting previously unselected package lib32quadmath0.
+#9 9.955 Preparing to unpack .../18-lib32quadmath0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 9.958 Unpacking lib32quadmath0 (14.2.0-4ubuntu2~24.04.1) ...
+#9 9.998 Selecting previously unselected package libx32quadmath0.
+#9 10.00 Preparing to unpack .../19-libx32quadmath0_14.2.0-4ubuntu2~24.04.1_amd64.deb ...
+#9 10.01 Unpacking libx32quadmath0 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.04 Selecting previously unselected package lib32gcc-13-dev.
+#9 10.04 Preparing to unpack .../20-lib32gcc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#9 10.04 Unpacking lib32gcc-13-dev (13.3.0-6ubuntu2~24.04.1) ...
+#9 10.13 Selecting previously unselected package libx32gcc-13-dev.
+#9 10.13 Preparing to unpack .../21-libx32gcc-13-dev_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#9 10.13 Unpacking libx32gcc-13-dev (13.3.0-6ubuntu2~24.04.1) ...
+#9 10.22 Selecting previously unselected package gcc-13-multilib.
+#9 10.23 Preparing to unpack .../22-gcc-13-multilib_13.3.0-6ubuntu2~24.04.1_amd64.deb ...
+#9 10.23 Unpacking gcc-13-multilib (13.3.0-6ubuntu2~24.04.1) ...
+#9 10.26 Selecting previously unselected package gcc-multilib.
+#9 10.26 Preparing to unpack .../23-gcc-multilib_4%3a13.2.0-7ubuntu1_amd64.deb ...
+#9 10.26 Unpacking gcc-multilib (4:13.2.0-7ubuntu1) ...
+#9 10.31 Setting up libc6-x32 (2.39-0ubuntu8.7) ...
+#9 10.32 Setting up libx32gomp1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.33 Setting up libc6-i386 (2.39-0ubuntu8.7) ...
+#9 10.35 Setting up libx32quadmath0 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.36 Setting up lib32atomic1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.37 Setting up libx32atomic1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.38 Setting up libc6-dev-i386 (2.39-0ubuntu8.7) ...
+#9 10.39 Setting up lib32itm1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.41 Setting up libx32gcc-s1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.42 Setting up libx32itm1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.43 Setting up libx32asan8 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.44 Setting up libc6-dev-x32 (2.39-0ubuntu8.7) ...
+#9 10.45 Setting up lib32gomp1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.46 Setting up lib32gcc-s1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.47 Setting up lib32stdc++6 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.49 Setting up lib32asan8 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.50 Setting up lib32quadmath0 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.51 Setting up libx32stdc++6 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.52 Setting up libx32ubsan1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.53 Setting up lib32ubsan1 (14.2.0-4ubuntu2~24.04.1) ...
+#9 10.53 Setting up lib32gcc-13-dev (13.3.0-6ubuntu2~24.04.1) ...
+#9 10.54 Setting up libx32gcc-13-dev (13.3.0-6ubuntu2~24.04.1) ...
+#9 10.55 Setting up gcc-13-multilib (13.3.0-6ubuntu2~24.04.1) ...
+#9 10.56 Setting up gcc-multilib (4:13.2.0-7ubuntu1) ...
+#9 10.57 Processing triggers for libc-bin (2.39-0ubuntu8.7) ...
+#9 DONE 10.9s
+
+#10 [6/7] COPY stream.c /
+#10 DONE 0.1s
+
+#11 [7/7] COPY entrypoint.sh /
+#11 DONE 0.0s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 11.0s done
+#12 exporting manifest sha256:3ccd3f378394b57b110f934598c662e8532dad3c98b36a97f2f22968fbf3ff86 0.0s done
+#12 exporting config sha256:7b4a5c4e605d02c5168bc464b3ce431dcafbbfb6cc28767f0b14b8e6c9afe48c 0.0s done
+#12 exporting attestation manifest sha256:6283eb040967bd1c3e7d246db80cae841d04f6f8a208f6e4a3d858ce9d2e3916 0.0s done
+#12 exporting manifest list sha256:f11843671b17c7685e0e63a58e1a2307047e834fc33e3e8cafdf8778176d0de1 0.0s done
+#12 naming to docker.io/library/stream:latest done
+#12 unpacking to docker.io/library/stream:latest
+#12 unpacking to docker.io/library/stream:latest 3.0s done
+#12 DONE 14.1s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 18:22:56] [INFO] [Runtime=runc] [Benchmark=s] [Iteration=1/3]
+[2026-04-29 18:22:56] [INFO] Running s (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name stream stream 1
+76eddb4bdbe15cd0a40f8d8d907a70e74c6cc9e368b1a385747db89dc0aa3979
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 7474 microseconds.
+   (= 7474 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16293.3     0.010650     0.009820     0.011485
+Scale:           -361.1    -0.038917    -0.443141     0.013496
+Add:            17692.5     0.015678     0.013565     0.018292
+Triad:          18179.1     0.015167     0.013202     0.017671
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:22:58] [INFO] Cooling down (10s)
+[2026-04-29 18:23:08] [INFO] [Runtime=runc] [Benchmark=s] [Iteration=2/3]
+[2026-04-29 18:23:08] [INFO] Running s (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name stream stream 1
+6a205d34d3c7c75f6ec895dda45f55c906d53cd6ed17257834c330c132cb0bee
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 8475 microseconds.
+   (= 8475 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16599.2     0.012101     0.009639     0.016483
+Scale:          15649.7     0.011721     0.010224     0.013682
+Add:            16181.2     0.016565     0.014832     0.017890
+Triad:          17217.7     0.015313     0.013939     0.017879
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:23:10] [INFO] Cooling down (10s)
+[2026-04-29 18:23:20] [INFO] [Runtime=runc] [Benchmark=s] [Iteration=3/3]
+[2026-04-29 18:23:20] [INFO] Running s (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name stream stream 1
+ee9c1a9f440d64dcb695a1759bc88001fabb732560717a8e158b03d3f0612d48
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 13856 microseconds.
+   (= 13856 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16415.3     0.011470     0.009747     0.013011
+Scale:          16186.4     0.011921     0.009885     0.013685
+Add:            16611.1     0.016945     0.014448     0.022413
+Triad:          17528.6     0.014826     0.013692     0.016774
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 18:23:22] [INFO] [Runtime=crun] [Benchmark=s] [Iteration=1/3]
+[2026-04-29 18:23:22] [INFO] Running s (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name stream stream 1
+01fd475ed80fb21f4c262549abd09a22d4b69075656f4929ab6b54c6f64c85ec
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 8544 microseconds.
+   (= 8544 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           15857.1     0.011691     0.010090     0.013241
+Scale:          15364.1     0.011735     0.010414     0.013964
+Add:            17277.4     0.017061     0.013891     0.019742
+Triad:          17176.0     0.016127     0.013973     0.019229
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:23:24] [INFO] Cooling down (10s)
+[2026-04-29 18:23:33] [INFO] [Runtime=crun] [Benchmark=s] [Iteration=2/3]
+[2026-04-29 18:23:33] [INFO] Running s (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name stream stream 1
+617c9968e8c61eff965953d19fadec85e38d49c156adc418adc3ae0a4d5b5d99
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 8315 microseconds.
+   (= 8315 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           17080.8     0.011136     0.009367     0.013629
+Scale:          15552.1     0.011848     0.010288     0.014474
+Add:            17812.1     0.015250     0.013474     0.018647
+Triad:          18918.5     0.015053     0.012686     0.019883
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:23:35] [INFO] Cooling down (10s)
+[2026-04-29 18:23:45] [INFO] [Runtime=crun] [Benchmark=s] [Iteration=3/3]
+[2026-04-29 18:23:45] [INFO] Running s (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name stream stream 1
+6dc20f4a74ef79e66c6ccb813c47b13b575ed3558d4fe3a64cff7bfa4d83030d
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 9345 microseconds.
+   (= 9345 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16166.5     0.010777     0.009897     0.011715
+Scale:          16316.3     0.011979     0.009806     0.015813
+Add:            16910.0     0.015675     0.014193     0.019557
+Triad:          19036.9     0.015695     0.012607     0.023474
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 18:23:47] [INFO] [Runtime=youki] [Benchmark=s] [Iteration=1/3]
+[2026-04-29 18:23:47] [INFO] Running s (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name stream stream 1
+16b2453d38baad4881fa52a642b8aadb1615fc8a92a433fbf7da742401007f08
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 8685 microseconds.
+   (= 8685 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16080.5     0.010807     0.009950     0.012812
+Scale:          16251.9     0.011073     0.009845     0.013810
+Add:            17784.4     0.014684     0.013495     0.016401
+Triad:          18116.0     0.014174     0.013248     0.016490
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:23:49] [INFO] Cooling down (10s)
+[2026-04-29 18:23:59] [INFO] [Runtime=youki] [Benchmark=s] [Iteration=2/3]
+[2026-04-29 18:23:59] [INFO] Running s (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name stream stream 1
+50d704291619d47031cf96f9ce6f3545a0bd3e9bf7e17ab0cee5c6d2331f6425
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 7951 microseconds.
+   (= 7951 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16922.3     0.010717     0.009455     0.013333
+Scale:          15466.4     0.011958     0.010345     0.015093
+Add:            17974.9     0.014247     0.013352     0.015777
+Triad:          19091.8     0.014495     0.012571     0.017780
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:24:01] [INFO] Cooling down (10s)
+[2026-04-29 18:24:10] [INFO] [Runtime=youki] [Benchmark=s] [Iteration=3/3]
+[2026-04-29 18:24:10] [INFO] Running s (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name stream stream 1
+83a85de40e250df39a452e94ebf3f654e0b85cc7ebfe3519aca022054ce13166
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 8491 microseconds.
+   (= 8491 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16109.5     0.010917     0.009932     0.012221
+Scale:          15724.8     0.014445     0.010175     0.029858
+Add:            17817.1     0.016299     0.013470     0.022708
+Triad:          17762.1     0.015201     0.013512     0.017088
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 18:24:12] [INFO] [Runtime=runsc] [Benchmark=s] [Iteration=1/3]
+[2026-04-29 18:24:12] [INFO] Running s (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name stream stream 1
+e486811d69eb494503ed658588293b1fc4d36ac9d23668dfa33e5fe43c013416
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 5 microseconds.
+Each test below will take on the order of 20859 microseconds.
+   (= 4171 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16432.1     0.011346     0.009737     0.012931
+Scale:          16578.7     0.010763     0.009651     0.012862
+Add:            17287.5     0.015244     0.013883     0.017686
+Triad:          18643.8     0.015822     0.012873     0.020127
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:24:14] [INFO] Cooling down (10s)
+[2026-04-29 18:24:24] [INFO] [Runtime=runsc] [Benchmark=s] [Iteration=2/3]
+[2026-04-29 18:24:24] [INFO] Running s (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name stream stream 1
+51c18eda2cb3dcd3aec52e76cb42062a25139adfe601cd7fb9271382fadd1d51
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 6 microseconds.
+Each test below will take on the order of 20017 microseconds.
+   (= 3336 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16575.4     0.011388     0.009653     0.013163
+Scale:          16003.1     0.011031     0.009998     0.012430
+Add:            18288.5     0.014176     0.013123     0.016221
+Triad:          19358.0     0.013734     0.012398     0.015497
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:24:27] [INFO] Cooling down (10s)
+[2026-04-29 18:24:36] [INFO] [Runtime=runsc] [Benchmark=s] [Iteration=3/3]
+[2026-04-29 18:24:36] [INFO] Running s (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name stream stream 1
+a36ff870a76ebc1ebd3f077f9d2fa3ecd16a191c874c59c7e802904471a26707
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 5 microseconds.
+Each test below will take on the order of 19168 microseconds.
+   (= 3833 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           17158.1     0.010370     0.009325     0.015401
+Scale:          16395.2     0.011256     0.009759     0.015711
+Add:            18722.1     0.014532     0.012819     0.017679
+Triad:          18795.5     0.013365     0.012769     0.014492
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 18:24:39] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=s] [Iteration=1/3]
+[2026-04-29 18:24:39] [INFO] Running s (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name stream stream 1
+6ef111e92fda69eeb2531787dc4177414a8a01c3deb284e8ee6932c00c5892ba
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 9186 microseconds.
+   (= 9186 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16985.3     0.010054     0.009420     0.010755
+Scale:          16375.2     0.011104     0.009771     0.013184
+Add:            18049.1     0.014352     0.013297     0.015830
+Triad:          19052.0     0.013665     0.012597     0.015207
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:24:46] [INFO] Cooling down (10s)
+[2026-04-29 18:24:56] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=s] [Iteration=2/3]
+[2026-04-29 18:24:56] [INFO] Running s (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name stream stream 1
+3a4ca0be13900d5e35ea854a0551f9726945e4bfac9259a4b4ae97268653fea5
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 9838 microseconds.
+   (= 9838 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16938.1     0.010966     0.009446     0.015766
+Scale:          16936.8     0.011292     0.009447     0.015864
+Add:            18659.7     0.015427     0.012862     0.020546
+Triad:          18775.2     0.014000     0.012783     0.016763
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+[2026-04-29 18:25:02] [INFO] Cooling down (10s)
+[2026-04-29 18:25:12] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=s] [Iteration=3/3]
+[2026-04-29 18:25:12] [INFO] Running s (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name stream stream 1
+06ceab1845f81962944ff525e5dcffc5f1d6f5aa8fa0e1becc75a68ea0f0676e
+Running instance 1 for 
+All runs complete!
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 11071 microseconds.
+   (= 11071 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           16561.5     0.010627     0.009661     0.011838
+Scale:          16453.9     0.011320     0.009724     0.015724
+Add:            18087.3     0.016642     0.013269     0.025873
+Triad:          17690.0     0.014846     0.013567     0.017758
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+stream
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

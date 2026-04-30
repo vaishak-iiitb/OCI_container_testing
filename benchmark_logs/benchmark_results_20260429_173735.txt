@@ -1,0 +1,80 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 17:37:35] [INFO] Benchmark: nc
+[2026-04-29 17:37:35] [INFO] Iterations: 3
+[2026-04-29 17:37:35] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 17:37:35] [INFO] Building nc
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 17:37:38] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=1/3]
+[2026-04-29 17:37:38] [INFO] Running nc (runtime=runc)
+[2026-04-29 17:37:39] [INFO] Cooling down (10s)
+[2026-04-29 17:37:49] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=2/3]
+[2026-04-29 17:37:49] [INFO] Running nc (runtime=runc)
+[2026-04-29 17:37:50] [INFO] Cooling down (10s)
+[2026-04-29 17:38:00] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=3/3]
+[2026-04-29 17:38:00] [INFO] Running nc (runtime=runc)
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 17:38:02] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=1/3]
+[2026-04-29 17:38:02] [INFO] Running nc (runtime=crun)
+[2026-04-29 17:38:04] [INFO] Cooling down (10s)
+[2026-04-29 17:38:14] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=2/3]
+[2026-04-29 17:38:14] [INFO] Running nc (runtime=crun)
+[2026-04-29 17:38:16] [INFO] Cooling down (10s)
+[2026-04-29 17:38:26] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=3/3]
+[2026-04-29 17:38:26] [INFO] Running nc (runtime=crun)
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 17:38:27] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=1/3]
+[2026-04-29 17:38:27] [INFO] Running nc (runtime=youki)
+[2026-04-29 17:38:28] [INFO] Cooling down (10s)
+[2026-04-29 17:38:38] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=2/3]
+[2026-04-29 17:38:38] [INFO] Running nc (runtime=youki)
+[2026-04-29 17:38:39] [INFO] Cooling down (10s)
+[2026-04-29 17:38:49] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=3/3]
+[2026-04-29 17:38:49] [INFO] Running nc (runtime=youki)
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 17:38:50] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=1/3]
+[2026-04-29 17:38:50] [INFO] Running nc (runtime=runsc)
+[2026-04-29 17:38:52] [INFO] Cooling down (10s)
+[2026-04-29 17:39:02] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=2/3]
+[2026-04-29 17:39:02] [INFO] Running nc (runtime=runsc)
+[2026-04-29 17:39:04] [INFO] Cooling down (10s)
+[2026-04-29 17:39:14] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=3/3]
+[2026-04-29 17:39:14] [INFO] Running nc (runtime=runsc)
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 17:39:15] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=1/3]
+[2026-04-29 17:39:15] [INFO] Running nc (runtime=io.containerd.kata.v2)
+[2026-04-29 17:39:20] [INFO] Cooling down (10s)
+[2026-04-29 17:39:30] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=2/3]
+[2026-04-29 17:39:30] [INFO] Running nc (runtime=io.containerd.kata.v2)
+[2026-04-29 17:39:36] [INFO] Cooling down (10s)
+[2026-04-29 17:39:46] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=3/3]
+[2026-04-29 17:39:46] [INFO] Running nc (runtime=io.containerd.kata.v2)
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

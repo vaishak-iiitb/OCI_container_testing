@@ -1,0 +1,39 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-30 08:52:54] [INFO] Benchmark: cb
+[2026-04-30 08:52:54] [INFO] Iterations: 3
+[2026-04-30 08:52:54] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-30 08:52:54] [INFO] Building cb
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-30 08:53:03] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=1/3]
+[2026-04-30 08:53:03] [INFO] Running cb (runtime=runc)
+[2026-04-30 08:53:03] [INFO] Running container bootup benchmark
+[2026-04-30 08:53:06] [INFO] Cooling down (10s)
+[2026-04-30 08:53:17] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=2/3]
+[2026-04-30 08:53:17] [INFO] Running cb (runtime=runc)
+[2026-04-30 08:53:17] [INFO] Running container bootup benchmark
+[2026-04-30 08:53:19] [INFO] Cooling down (10s)
+[2026-04-30 08:53:29] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=3/3]
+[2026-04-30 08:53:29] [INFO] Running cb (runtime=runc)
+[2026-04-30 08:53:29] [INFO] Running container bootup benchmark
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-30 08:53:32] [INFO] [Runtime=crun] [Benchmark=cb] [Iteration=1/3]
+[2026-04-30 08:53:32] [INFO] Running cb (runtime=crun)
+[2026-04-30 08:53:32] [INFO] Running container bootup benchmark
+[2026-04-30 08:53:36] [INFO] Cooling down (10s)
+[2026-04-30 08:53:46] [INFO] [Runtime=crun] [Benchmark=cb] [Iteration=2/3]
+[2026-04-30 08:53:46] [INFO] Running cb (runtime=crun)
+[2026-04-30 08:53:46] [INFO] Running container bootup benchmark
+[2026-04-30 08:53:49] [INFO] Cooling down (10s)

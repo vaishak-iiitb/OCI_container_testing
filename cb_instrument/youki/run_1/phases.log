@@ -1,0 +1,7 @@
+PHASE_ENTRYPOINT 1777539360033366562
+2: eth0@if345: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether ba:32:fe:b4:fa:b1 brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet 172.17.0.2/16 brd 172.17.255.255 scope global eth0
+       valid_lft forever preferred_lft forever
+PHASE_NETUP 1777539360036137772
+PHASE_PORT_READY 1777539360055284610

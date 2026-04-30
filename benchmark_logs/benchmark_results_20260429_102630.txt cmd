@@ -1,0 +1,426 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 10:26:30] [INFO] Benchmark: cb
+[2026-04-29 10:26:30] [INFO] Iterations: 3
+[2026-04-29 10:26:30] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 10:26:30] [INFO] Building cb
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 476B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/httpd:2.4
+#2 DONE 1.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/httpd:2.4@sha256:89a0b59e6d7285f00fc8df952a1579c31eb035cbdccb96690051e8bb6432cbea
+#4 resolve docker.io/library/httpd:2.4@sha256:89a0b59e6d7285f00fc8df952a1579c31eb035cbdccb96690051e8bb6432cbea 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 702B done
+#5 DONE 0.0s
+
+#6 [2/6] RUN apt-get update  && apt-get install -y --no-install-recommends iproute2  && rm -rf /var/lib/apt/lists/*
+#6 CACHED
+
+#7 [3/6] RUN rm -rf /usr/local/apache2/htdocs/*
+#7 CACHED
+
+#8 [4/6] COPY index.html /usr/local/apache2/htdocs/
+#8 CACHED
+
+#9 [5/6] COPY entrypoint.sh /usr/local/bin/entrypoint.sh
+#9 DONE 0.0s
+
+#10 [6/6] RUN chmod +x /usr/local/bin/entrypoint.sh
+#10 DONE 0.4s
+
+#11 exporting to image
+#11 exporting layers 0.1s done
+#11 exporting manifest sha256:476647990fe7e5b53bb12c9119468402d6aa7b8e26a35b5847ca5333baf94311 0.0s done
+#11 exporting config sha256:83edf3bd376fdcb1614a8802979e551d26de650b1695198b018db38c6f3f0729 done
+#11 exporting attestation manifest sha256:a7a29cc449474b4814902df7c2d536d9c1f5b5113152d3543914e09b7d23933c 0.0s done
+#11 exporting manifest list sha256:1f28d90244c51dfc6c07ace0fa9be7bcb31df0e6ac3cc689a86bda9d9ebb7dc2 0.0s done
+#11 naming to docker.io/library/container_bootup_low:latest
+#11 naming to docker.io/library/container_bootup_low:latest done
+#11 unpacking to docker.io/library/container_bootup_low:latest 0.1s done
+#11 DONE 0.3s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 10:26:33] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=1/3]
+[2026-04-29 10:26:33] [INFO] Running cb (runtime=runc)
+[2026-04-29 10:26:33] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runc
+-----------------------------------
+Run #1
+  Total wall-clock:    590 ms
+  Runtime overhead:    440 ms  (docker run → entrypoint)
+  Apache init:         67 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/runc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               590 ms
+Runtime overhead:            440 ms
+Apache init:                 67 ms
+Unaccounted (overlap):       83 ms
+
+Full instrument data: ./cb_instrument/runc/
+[2026-04-29 10:26:35] [INFO] Cooling down (10s)
+[2026-04-29 10:26:45] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=2/3]
+[2026-04-29 10:26:45] [INFO] Running cb (runtime=runc)
+[2026-04-29 10:26:45] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runc
+-----------------------------------
+Run #1
+  Total wall-clock:    486 ms
+  Runtime overhead:    343 ms  (docker run → entrypoint)
+  Apache init:         25 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/runc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               486 ms
+Runtime overhead:            343 ms
+Apache init:                 25 ms
+Unaccounted (overlap):       118 ms
+
+Full instrument data: ./cb_instrument/runc/
+[2026-04-29 10:26:48] [INFO] Cooling down (10s)
+[2026-04-29 10:26:58] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=3/3]
+[2026-04-29 10:26:58] [INFO] Running cb (runtime=runc)
+[2026-04-29 10:26:58] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runc
+-----------------------------------
+Run #1
+  Total wall-clock:    643 ms
+  Runtime overhead:    485 ms  (docker run → entrypoint)
+  Apache init:         23 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/runc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               643 ms
+Runtime overhead:            485 ms
+Apache init:                 23 ms
+Unaccounted (overlap):       135 ms
+
+Full instrument data: ./cb_instrument/runc/
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 10:26:59] [INFO] [Runtime=crun] [Benchmark=cb] [Iteration=1/3]
+[2026-04-29 10:26:59] [INFO] Running cb (runtime=crun)
+[2026-04-29 10:26:59] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: crun
+-----------------------------------
+Run #1
+  Total wall-clock:    953 ms
+  Runtime overhead:    603 ms  (docker run → entrypoint)
+  Apache init:         43 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/crun/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               953 ms
+Runtime overhead:            603 ms
+Apache init:                 43 ms
+Unaccounted (overlap):       307 ms
+
+Full instrument data: ./cb_instrument/crun/
+[2026-04-29 10:27:02] [INFO] Cooling down (10s)
+[2026-04-29 10:27:12] [INFO] [Runtime=crun] [Benchmark=cb] [Iteration=2/3]
+[2026-04-29 10:27:12] [INFO] Running cb (runtime=crun)
+[2026-04-29 10:27:12] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: crun
+-----------------------------------
+Run #1
+  Total wall-clock:    889 ms
+  Runtime overhead:    682 ms  (docker run → entrypoint)
+  Apache init:         70 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/crun/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               889 ms
+Runtime overhead:            682 ms
+Apache init:                 70 ms
+Unaccounted (overlap):       137 ms
+
+Full instrument data: ./cb_instrument/crun/
+[2026-04-29 10:27:19] [INFO] Cooling down (10s)
+[2026-04-29 10:27:29] [INFO] [Runtime=crun] [Benchmark=cb] [Iteration=3/3]
+[2026-04-29 10:27:29] [INFO] Running cb (runtime=crun)
+[2026-04-29 10:27:29] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: crun
+-----------------------------------
+Run #1
+  Total wall-clock:    1520 ms
+  Runtime overhead:    1307 ms  (docker run → entrypoint)
+  Apache init:         83 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/crun/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1520 ms
+Runtime overhead:            1307 ms
+Apache init:                 83 ms
+Unaccounted (overlap):       130 ms
+
+Full instrument data: ./cb_instrument/crun/
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 10:27:36] [INFO] [Runtime=youki] [Benchmark=cb] [Iteration=1/3]
+[2026-04-29 10:27:36] [INFO] Running cb (runtime=youki)
+[2026-04-29 10:27:36] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: youki
+-----------------------------------
+Run #1
+  Total wall-clock:    1544 ms
+  Runtime overhead:    1269 ms  (docker run → entrypoint)
+  Apache init:         32 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/youki/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1544 ms
+Runtime overhead:            1269 ms
+Apache init:                 32 ms
+Unaccounted (overlap):       243 ms
+
+Full instrument data: ./cb_instrument/youki/
+[2026-04-29 10:27:39] [INFO] Cooling down (10s)
+[2026-04-29 10:27:49] [INFO] [Runtime=youki] [Benchmark=cb] [Iteration=2/3]
+[2026-04-29 10:27:49] [INFO] Running cb (runtime=youki)
+[2026-04-29 10:27:49] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: youki
+-----------------------------------
+Run #1
+  Total wall-clock:    937 ms
+  Runtime overhead:    712 ms  (docker run → entrypoint)
+  Apache init:         28 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/youki/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               937 ms
+Runtime overhead:            712 ms
+Apache init:                 28 ms
+Unaccounted (overlap):       197 ms
+
+Full instrument data: ./cb_instrument/youki/
+[2026-04-29 10:27:52] [INFO] Cooling down (10s)
+[2026-04-29 10:28:01] [INFO] [Runtime=youki] [Benchmark=cb] [Iteration=3/3]
+[2026-04-29 10:28:01] [INFO] Running cb (runtime=youki)
+[2026-04-29 10:28:01] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: youki
+-----------------------------------
+Run #1
+  Total wall-clock:    1725 ms
+  Runtime overhead:    1517 ms  (docker run → entrypoint)
+  Apache init:         53 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/youki/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1725 ms
+Runtime overhead:            1517 ms
+Apache init:                 53 ms
+Unaccounted (overlap):       155 ms
+
+Full instrument data: ./cb_instrument/youki/
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 10:28:04] [INFO] [Runtime=runsc] [Benchmark=cb] [Iteration=1/3]
+[2026-04-29 10:28:04] [INFO] Running cb (runtime=runsc)
+[2026-04-29 10:28:04] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runsc
+-----------------------------------
+Run #1
+  Total wall-clock:    1187 ms
+  Runtime overhead:    0 ms  (docker run → entrypoint)
+  Apache init:         0 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/runsc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1187 ms
+Runtime overhead:            0 ms
+Apache init:                 0 ms
+Unaccounted (overlap):       1187 ms
+
+Full instrument data: ./cb_instrument/runsc/
+[2026-04-29 10:28:07] [INFO] Cooling down (10s)
+[2026-04-29 10:28:17] [INFO] [Runtime=runsc] [Benchmark=cb] [Iteration=2/3]
+[2026-04-29 10:28:17] [INFO] Running cb (runtime=runsc)
+[2026-04-29 10:28:17] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runsc
+-----------------------------------
+Run #1
+  Total wall-clock:    1292 ms
+  Runtime overhead:    0 ms  (docker run → entrypoint)
+  Apache init:         0 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/runsc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               1292 ms
+Runtime overhead:            0 ms
+Apache init:                 0 ms
+Unaccounted (overlap):       1292 ms
+
+Full instrument data: ./cb_instrument/runsc/
+[2026-04-29 10:28:21] [INFO] Cooling down (10s)
+[2026-04-29 10:28:31] [INFO] [Runtime=runsc] [Benchmark=cb] [Iteration=3/3]
+[2026-04-29 10:28:31] [INFO] Running cb (runtime=runsc)
+[2026-04-29 10:28:31] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: runsc
+-----------------------------------
+Run #1
+  Total wall-clock:    887 ms
+  Runtime overhead:    0 ms  (docker run → entrypoint)
+  Apache init:         0 ms        (entrypoint → port ready)
+  Events create→start: 0 ms
+  Instrument dir:      ./cb_instrument/runsc/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               887 ms
+Runtime overhead:            0 ms
+Apache init:                 0 ms
+Unaccounted (overlap):       887 ms
+
+Full instrument data: ./cb_instrument/runsc/
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 10:28:33] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=cb] [Iteration=1/3]
+[2026-04-29 10:28:33] [INFO] Running cb (runtime=io.containerd.kata.v2)
+[2026-04-29 10:28:33] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: io.containerd.kata.v2
+-----------------------------------
+Run #1
+  Total wall-clock:    12967 ms
+  Runtime overhead:    2342 ms  (docker run → entrypoint)
+  Apache init:         10208 ms        (entrypoint → port ready)
+  Events create→start: 2000 ms
+  Instrument dir:      ./cb_instrument/io.containerd.kata.v2/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               12967 ms
+Runtime overhead:            2342 ms
+Apache init:                 10208 ms
+Unaccounted (overlap):       417 ms
+
+Full instrument data: ./cb_instrument/io.containerd.kata.v2/
+[2026-04-29 10:28:48] [INFO] Cooling down (10s)
+[2026-04-29 10:28:58] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=cb] [Iteration=2/3]
+[2026-04-29 10:28:58] [INFO] Running cb (runtime=io.containerd.kata.v2)
+[2026-04-29 10:28:58] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: io.containerd.kata.v2
+-----------------------------------
+Run #1
+  Total wall-clock:    12644 ms
+  Runtime overhead:    2975 ms  (docker run → entrypoint)
+  Apache init:         10184 ms        (entrypoint → port ready)
+  Events create→start: 3000 ms
+  Instrument dir:      ./cb_instrument/io.containerd.kata.v2/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               12644 ms
+Runtime overhead:            2975 ms
+Apache init:                 10184 ms
+Unaccounted (overlap):       -515 ms
+
+Full instrument data: ./cb_instrument/io.containerd.kata.v2/
+[2026-04-29 10:29:13] [INFO] Cooling down (10s)
+[2026-04-29 10:29:23] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=cb] [Iteration=3/3]
+[2026-04-29 10:29:23] [INFO] Running cb (runtime=io.containerd.kata.v2)
+[2026-04-29 10:29:23] [INFO] Running container bootup benchmark
+Starting container boot time test...
+Iterations: 1
+Runtime: io.containerd.kata.v2
+-----------------------------------
+Run #1
+  Total wall-clock:    12385 ms
+  Runtime overhead:    1801 ms  (docker run → entrypoint)
+  Apache init:         10176 ms        (entrypoint → port ready)
+  Events create→start: 1000 ms
+  Instrument dir:      ./cb_instrument/io.containerd.kata.v2/run_1/
+-----------------------------------
+
+=== Averages over 1 iteration(s) ===
+Total startup:               12385 ms
+Runtime overhead:            1801 ms
+Apache init:                 10176 ms
+Unaccounted (overlap):       408 ms
+
+Full instrument data: ./cb_instrument/io.containerd.kata.v2/
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

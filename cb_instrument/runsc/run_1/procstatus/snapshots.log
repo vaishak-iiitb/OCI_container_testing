@@ -1,0 +1,1140 @@
+=== snapshot_0 1777455515599845014 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	22973
+Ngid:	0
+Pid:	22973
+PPid:	22939
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	22973	1
+NSpid:	22973	1
+NSpgid:	22973	1
+NSsid:	22973	1
+Kthread:	0
+VmPeak:	 4639508 kB
+VmSize:	 4604692 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   42060 kB
+VmRSS:	   40456 kB
+RssAnon:	   11664 kB
+RssFile:	   28060 kB
+RssShmem:	     732 kB
+VmData:	   72120 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     428 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	52
+nonvoluntary_ctxt_switches:	1
+=== snapshot_0 1777456020508759621 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	48853
+Ngid:	0
+Pid:	48853
+PPid:	48824
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	48853	1
+NSpid:	48853	1
+NSpgid:	48853	1
+NSsid:	48853	1
+Kthread:	0
+VmPeak:	 4658848 kB
+VmSize:	 4624048 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   46680 kB
+VmRSS:	   46316 kB
+RssAnon:	   13688 kB
+RssFile:	   28708 kB
+RssShmem:	    3920 kB
+VmData:	   72888 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     736 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	23
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	131
+nonvoluntary_ctxt_switches:	1
+=== snapshot_0 1777456035499406036 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	49796
+Ngid:	0
+Pid:	49796
+PPid:	49771
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	49796	1
+NSpid:	49796	1
+NSpgid:	49796	1
+NSsid:	49796	1
+Kthread:	0
+VmPeak:	 4658352 kB
+VmSize:	 4623536 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   47092 kB
+VmRSS:	   46392 kB
+RssAnon:	   13824 kB
+RssFile:	   29204 kB
+RssShmem:	    3364 kB
+VmData:	   72376 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     724 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	129
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777456047107872976 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	50650
+Ngid:	0
+Pid:	50650
+PPid:	50625
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	50650	1
+NSpid:	50650	1
+NSpgid:	50650	1
+NSsid:	50650	1
+Kthread:	0
+VmPeak:	 4604468 kB
+VmSize:	 4604468 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   42556 kB
+VmRSS:	   42556 kB
+RssAnon:	   11664 kB
+RssFile:	   29176 kB
+RssShmem:	    1716 kB
+VmData:	   71864 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     408 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	20
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	fffffffc00001000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	177
+nonvoluntary_ctxt_switches:	2
+=== snapshot_0 1777456707830762956 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	83278
+Ngid:	0
+Pid:	83278
+PPid:	83241
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	83278	1
+NSpid:	83278	1
+NSpgid:	83278	1
+NSsid:	83278	1
+Kthread:	0
+VmPeak:	 3545620 kB
+VmSize:	 3527188 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   39288 kB
+VmRSS:	   38920 kB
+RssAnon:	   11232 kB
+RssFile:	   27296 kB
+RssShmem:	     392 kB
+VmData:	   71864 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     336 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	181
+nonvoluntary_ctxt_switches:	0
+=== snapshot_1 1777456707890899934 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	83278
+Ngid:	0
+Pid:	83278
+PPid:	83241
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	83278	1
+NSpid:	83278	1
+NSpgid:	83278	1
+NSsid:	83278	1
+Kthread:	0
+VmPeak:	 3590932 kB
+VmSize:	 3590932 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   41472 kB
+VmRSS:	   41472 kB
+RssAnon:	   11664 kB
+RssFile:	   29024 kB
+RssShmem:	     784 kB
+VmData:	   72120 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     456 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	181
+nonvoluntary_ctxt_switches:	0
+=== snapshot_2 1777456707949198473 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	83278
+Ngid:	0
+Pid:	83278
+PPid:	83241
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	83278	1
+NSpid:	83278	1
+NSpgid:	83278	1
+NSsid:	83278	1
+Kthread:	0
+VmPeak:	 4604692 kB
+VmSize:	 4604692 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   42048 kB
+VmRSS:	   41944 kB
+RssAnon:	   12240 kB
+RssFile:	   28836 kB
+RssShmem:	     868 kB
+VmData:	   72120 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     396 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	181
+nonvoluntary_ctxt_switches:	0
+=== snapshot_3 1777456708007071439 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	83278
+Ngid:	0
+Pid:	83278
+PPid:	83241
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	83278	1
+NSpid:	83278	1
+NSpgid:	83278	1
+NSsid:	83278	1
+Kthread:	0
+VmPeak:	 4605060 kB
+VmSize:	 4605060 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   43816 kB
+VmRSS:	   43816 kB
+RssAnon:	   12384 kB
+RssFile:	   29124 kB
+RssShmem:	    2308 kB
+VmData:	   72376 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     564 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	181
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458166797877145 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	149372
+Ngid:	0
+Pid:	149372
+PPid:	149338
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	149372	1
+NSpid:	149372	1
+NSpgid:	149372	1
+NSsid:	149372	1
+Kthread:	0
+VmPeak:	 4604692 kB
+VmSize:	 4604692 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   42356 kB
+VmRSS:	   42356 kB
+RssAnon:	   11952 kB
+RssFile:	   28780 kB
+RssShmem:	    1624 kB
+VmData:	   68024 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     384 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	21
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	48
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458179626315407 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	150200
+Ngid:	0
+Pid:	150200
+PPid:	150171
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	150200	1
+NSpid:	150200	1
+NSpgid:	150200	1
+NSsid:	150200	1
+Kthread:	0
+VmPeak:	 4607348 kB
+VmSize:	 4607348 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   45712 kB
+VmRSS:	   45712 kB
+RssAnon:	   13104 kB
+RssFile:	   29264 kB
+RssShmem:	    3344 kB
+VmData:	   72632 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     676 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	21
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	32
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458191274580389 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	151078
+Ngid:	0
+Pid:	151078
+PPid:	151055
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	151078	1
+NSpid:	151078	1
+NSpgid:	151078	1
+NSsid:	151078	1
+Kthread:	0
+VmPeak:	 4623792 kB
+VmSize:	 4623792 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   47152 kB
+VmRSS:	   47152 kB
+RssAnon:	   13384 kB
+RssFile:	   30136 kB
+RssShmem:	    3632 kB
+VmData:	   72632 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     684 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	23
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	619
+nonvoluntary_ctxt_switches:	16
+=== snapshot_0 1777458486049599412 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	170727
+Ngid:	0
+Pid:	170727
+PPid:	170700
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	170727	1
+NSpid:	170727	1
+NSpgid:	170727	1
+NSsid:	170727	1
+Kthread:	0
+VmPeak:	 4672716 kB
+VmSize:	 4642028 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   46136 kB
+VmRSS:	   46136 kB
+RssAnon:	   13360 kB
+RssFile:	   28828 kB
+RssShmem:	    3948 kB
+VmData:	   72376 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     716 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	17/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	48
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458499233506427 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	171584
+Ngid:	0
+Pid:	171584
+PPid:	171557
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	171584	1
+NSpid:	171584	1
+NSpgid:	171584	1
+NSsid:	171584	1
+Kthread:	0
+VmPeak:	 4655440 kB
+VmSize:	 4621216 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   46364 kB
+VmRSS:	   45720 kB
+RssAnon:	   12816 kB
+RssFile:	   29948 kB
+RssShmem:	    2956 kB
+VmData:	   72120 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     524 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	39
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458511943369725 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	172460
+Ngid:	0
+Pid:	172460
+PPid:	172434
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	172460	1
+NSpid:	172460	1
+NSpgid:	172460	1
+NSsid:	172460	1
+Kthread:	0
+VmPeak:	 3556116 kB
+VmSize:	 3556116 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   40492 kB
+VmRSS:	   40492 kB
+RssAnon:	   10656 kB
+RssFile:	   28644 kB
+RssShmem:	    1192 kB
+VmData:	   68024 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     384 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	21
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	545
+nonvoluntary_ctxt_switches:	22
+=== snapshot_1 1777458511997884814 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	172460
+Ngid:	0
+Pid:	172460
+PPid:	172434
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	172460	1
+NSpid:	172460	1
+NSpgid:	172460	1
+NSsid:	172460	1
+Kthread:	0
+VmPeak:	 3570452 kB
+VmSize:	 3556372 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   41584 kB
+VmRSS:	   41584 kB
+RssAnon:	   11808 kB
+RssFile:	   28288 kB
+RssShmem:	    1488 kB
+VmData:	   72376 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     380 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	21
+SigQ:	13/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	545
+nonvoluntary_ctxt_switches:	22
+=== snapshot_2 1777458512052972151 ===
+Name:	exe
+Umask:	0000
+State:	D (disk sleep)
+Tgid:	172460
+Ngid:	0
+Pid:	172460
+PPid:	172434
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	172460	1
+NSpid:	172460	1
+NSpgid:	172460	1
+NSsid:	172460	1
+Kthread:	0
+VmPeak:	 4624016 kB
+VmSize:	 4624016 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   45800 kB
+VmRSS:	   45800 kB
+RssAnon:	   13248 kB
+RssFile:	   29272 kB
+RssShmem:	    3280 kB
+VmData:	   72888 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     536 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	24
+SigQ:	14/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	675
+nonvoluntary_ctxt_switches:	30
+=== snapshot_0 1777539364566801827 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	2061866
+Ngid:	0
+Pid:	2061866
+PPid:	2061831
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	2061866	1
+NSpid:	2061866	1
+NSpgid:	2061866	1
+NSsid:	2061866	1
+Kthread:	0
+VmPeak:	 4625584 kB
+VmSize:	 4625584 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   47404 kB
+VmRSS:	   47148 kB
+RssAnon:	   13104 kB
+RssFile:	   29736 kB
+RssShmem:	    4308 kB
+VmData:	   72376 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     712 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	37
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777539377669710316 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	2062734
+Ngid:	0
+Pid:	2062734
+PPid:	2062707
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	2062734	1
+NSpid:	2062734	1
+NSpgid:	2062734	1
+NSsid:	2062734	1
+Kthread:	0
+VmPeak:	 4625600 kB
+VmSize:	 4625600 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   46088 kB
+VmRSS:	   46056 kB
+RssAnon:	   13248 kB
+RssFile:	   29636 kB
+RssShmem:	    3172 kB
+VmData:	   72376 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     696 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	171
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777539390962651705 ===
+Name:	exe
+Umask:	0000
+State:	S (sleeping)
+Tgid:	2063640
+Ngid:	0
+Pid:	2063640
+PPid:	2063614
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	512
+Groups:	 
+NStgid:	2063640	1
+NSpid:	2063640	1
+NSpgid:	2063640	1
+NSsid:	2063640	1
+Kthread:	0
+VmPeak:	 4655456 kB
+VmSize:	 4625072 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   46904 kB
+VmRSS:	   46904 kB
+RssAnon:	   13392 kB
+RssFile:	   30024 kB
+RssShmem:	    3488 kB
+VmData:	   71864 kB
+VmStk:	     132 kB
+VmExe:	   13584 kB
+VmLib:	      20 kB
+VmPTE:	     660 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	22
+SigQ:	15/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	fffffffc00001000
+SigIgn:	0000000000000000
+SigCgt:	fffffffd7ffbfeff
+CapInh:	0000000000000000
+CapPrm:	000000000008001f
+CapEff:	000000000008001f
+CapBnd:	000000000008001f
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	193
+nonvoluntary_ctxt_switches:	4

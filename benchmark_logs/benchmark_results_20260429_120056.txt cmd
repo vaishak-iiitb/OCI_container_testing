@@ -1,0 +1,234 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 12:00:56] [INFO] Benchmark: nc
+[2026-04-29 12:00:56] [INFO] Iterations: 2
+[2026-04-29 12:00:56] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 12:00:56] [INFO] Building nc
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 157B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:latest
+#2 DONE 1.9s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 35B done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b
+#5 resolve docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b 0.0s done
+#5 DONE 0.0s
+
+#6 [2/4] RUN apt-get update
+#6 CACHED
+
+#7 [3/4] RUN apt-get install -y curl
+#7 CACHED
+
+#8 [4/4] COPY entrypoint.sh /
+#8 CACHED
+
+#9 exporting to image
+#9 exporting layers done
+#9 exporting manifest sha256:c6e49deea579a3fb1c56fcff98b5969bfa32492daa9a44126f1b4115dda638d3 done
+#9 exporting config sha256:683ed996efc074a185b6805eb00572809723a381e23bcbd5c8bfb3214bd84132 done
+#9 exporting attestation manifest sha256:60682b80c8f3b93e1ecb5a490d5e1f5023910cfa948acf8e20e57b8a4ead421e 0.0s done
+#9 exporting manifest list sha256:25adbc075b33e2911e648f27456b5a60256e6d07b5a69a6d6cee060292404a98 0.0s done
+#9 naming to docker.io/library/net_curl:latest done
+#9 unpacking to docker.io/library/net_curl:latest 0.0s done
+#9 DONE 0.1s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 12:00:59] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:00:59] [INFO] Running nc (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name net_curl net_curl 1
+194bc0f737064866b27ca1ce1b81befed9a8d349ad72eb441e40c19623a6a4fb
+=== Difference ===
+Metric          Value       
+bytes_recv      433509      
+bytes_sent      3052        
+packets_recv    38          
+packets_sent    34          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+[2026-04-29 12:01:00] [INFO] Cooling down (10s)
+[2026-04-29 12:01:10] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:01:10] [INFO] Running nc (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name net_curl net_curl 1
+af93806d7db5c2d23ee5e484d88c9ad33891e28be55272d1bf13d995aee00976
+=== Difference ===
+Metric          Value       
+bytes_recv      433773      
+bytes_sent      3394        
+packets_recv    42          
+packets_sent    39          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 12:01:12] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:01:12] [INFO] Running nc (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name net_curl net_curl 1
+510a283fc6092e2c9260e949a4c6e9c0ccc7efab5256cb1266c0308c478de5d1
+=== Difference ===
+Metric          Value       
+bytes_recv      436609      
+bytes_sent      6220        
+packets_recv    84          
+packets_sent    82          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+[2026-04-29 12:01:13] [INFO] Cooling down (10s)
+[2026-04-29 12:01:22] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:01:22] [INFO] Running nc (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name net_curl net_curl 1
+7c0ef1f6ba848a76b1b351bb9dbe8cb3ff6d37bcb994c3d300dbabac5717951e
+=== Difference ===
+Metric          Value       
+bytes_recv      433595      
+bytes_sent      3250        
+packets_recv    39          
+packets_sent    37          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 12:01:23] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:01:23] [INFO] Running nc (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name net_curl net_curl 1
+88af11a53433654078a083b037d996b16ad3cd32f19bf6c45b33ebfcd0fc9f40
+=== Difference ===
+Metric          Value       
+bytes_recv      433401      
+bytes_sent      3052        
+packets_recv    36          
+packets_sent    34          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+[2026-04-29 12:01:25] [INFO] Cooling down (10s)
+[2026-04-29 12:01:35] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:01:35] [INFO] Running nc (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name net_curl net_curl 1
+6e07cfe2383b5bbf3419d9ca7182e55c35642eadbd236ea06ef7fd2c3a59639f
+=== Difference ===
+Metric          Value       
+bytes_recv      437645      
+bytes_sent      7342        
+packets_recv    100         
+packets_sent    99          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 12:01:36] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:01:36] [INFO] Running nc (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name net_curl net_curl 1
+9912e70324798d48131512b0262126884e90b95c4c49b3c114592426cd29ad54
+=== Difference ===
+Metric          Value       
+bytes_recv      433349      
+bytes_sent      3040        
+packets_recv    43          
+packets_sent    34          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+[2026-04-29 12:01:38] [INFO] Cooling down (10s)
+[2026-04-29 12:01:47] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:01:47] [INFO] Running nc (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name net_curl net_curl 1
+3da92cc3115ae3cefc858df6895aa81ce4d6c4cd74237bb52fc2ecbf8441ac67
+=== Difference ===
+Metric          Value       
+bytes_recv      433233      
+bytes_sent      3226        
+packets_recv    42          
+packets_sent    37          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 12:01:49] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:01:49] [INFO] Running nc (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name net_curl net_curl 1
+356e339c20100ea4974b1c3dd45da546e17e251aa5cacd48587c6f63249c03d9
+=== Difference ===
+Metric          Value       
+bytes_recv      433995      
+bytes_sent      3382        
+packets_recv    43          
+packets_sent    39          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+[2026-04-29 12:01:54] [INFO] Cooling down (10s)
+[2026-04-29 12:02:04] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:02:04] [INFO] Running nc (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name net_curl net_curl 1
+12e73e38817d00741a68894bd77d3b659ecf7b7501371acbe6e0bdd3663a9a0d
+=== Difference ===
+Metric          Value       
+bytes_recv      436941      
+bytes_sent      6496        
+packets_recv    88          
+packets_sent    86          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+net_curl
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

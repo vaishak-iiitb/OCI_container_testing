@@ -1,0 +1,274 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-29 12:05:02] [INFO] Benchmark: nc
+[2026-04-29 12:05:02] [INFO] Iterations: 2
+[2026-04-29 12:05:02] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-29 12:05:02] [INFO] Building nc
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 157B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:latest
+#2 DONE 1.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 1.68kB done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b
+#5 resolve docker.io/library/ubuntu:latest@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b 0.0s done
+#5 DONE 0.0s
+
+#6 [2/4] RUN apt-get update
+#6 CACHED
+
+#7 [3/4] RUN apt-get install -y curl
+#7 CACHED
+
+#8 [4/4] COPY entrypoint.sh /
+#8 DONE 0.1s
+
+#9 exporting to image
+#9 exporting layers 0.1s done
+#9 exporting manifest sha256:5c83343cddc7e2537100acc756e560f1498f12e4bd1aea1d93d5cd096f24ad9d 0.0s done
+#9 exporting config sha256:e616d3fe661b62e94dfbc122440c8f53c8d768c416aa064e201903da7fbb21b7 0.0s done
+#9 exporting attestation manifest sha256:e54632abbb524d4b72e0b3aaec6cad3657614ef4ad0cc945a86cf9625180af86 0.0s done
+#9 exporting manifest list sha256:a59256eaa63fcdd05b7b64a9d6769aafdd9e48bbec0b5f5e5d23de8a845ae621 0.0s done
+#9 naming to docker.io/library/net_curl_low:latest done
+#9 unpacking to docker.io/library/net_curl_low:latest 0.0s done
+#9 DONE 0.2s
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-29 12:05:05] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:05:05] [INFO] Running nc (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+9adc94c378ff3f9023424959430794e742f85d8bd904665c1e99ea588fb03cbd
+=== Difference ===
+Metric          Value       
+bytes_recv      435553      
+bytes_sent      5098        
+packets_recv    68          
+packets_sent    65          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.157102 tcp=0.265612 tls=0.325302 total=0.479878
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+[2026-04-29 12:05:06] [INFO] Cooling down (10s)
+[2026-04-29 12:05:16] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:05:16] [INFO] Running nc (runtime=runc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runc --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+9803f611239639ed402bb49257b9eb609e2a7b118db8829a9181009fcbe94ad1
+=== Difference ===
+Metric          Value       
+bytes_recv      433773      
+bytes_sent      3316        
+packets_recv    42          
+packets_sent    38          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.236045 tcp=0.247063 tls=0.285330 total=0.341881
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-29 12:05:17] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:05:17] [INFO] Running nc (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+f2312dc230286202c92e5f78eff41ec1b96b1b055df4a96740ede1aa98568aa0
+=== Difference ===
+Metric          Value       
+bytes_recv      433973      
+bytes_sent      3514        
+packets_recv    44          
+packets_sent    41          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.026125 tcp=0.036540 tls=0.065513 total=0.135286
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+[2026-04-29 12:05:19] [INFO] Cooling down (10s)
+[2026-04-29 12:05:28] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:05:28] [INFO] Running nc (runtime=crun)
+docker run -d --memory=8g --memory-swap=8g --runtime=crun --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+8004d425fff76a1135ae82038eb996e3a412a006905311444b43b5ab47857d75
+=== Difference ===
+Metric          Value       
+bytes_recv      433443      
+bytes_sent      3118        
+packets_recv    37          
+packets_sent    35          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.022093 tcp=0.031201 tls=0.059198 total=0.118029
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-29 12:05:29] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:05:29] [INFO] Running nc (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name net_curl_low net_curl_low 1
+e70c21ba91f1a391a49b598cd6dbf9281e5a56497e4d629ff9a93b793e80ce67
+=== Difference ===
+Metric          Value       
+bytes_recv      433929      
+bytes_sent      3580        
+packets_recv    44          
+packets_sent    42          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.026453 tcp=0.035317 tls=0.373476 total=0.435580
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+[2026-04-29 12:05:31] [INFO] Cooling down (10s)
+[2026-04-29 12:05:41] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:05:41] [INFO] Running nc (runtime=youki)
+docker run -d --memory=8g --memory-swap=8g --runtime=youki --name net_curl_low net_curl_low 1
+208e9aa9f0cedc7cffcece391fa2807acef64807d0520b36b8ffbcc6c294963b
+=== Difference ===
+Metric          Value       
+bytes_recv      433443      
+bytes_sent      3154        
+packets_recv    37          
+packets_sent    35          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.045714 tcp=0.054230 tls=0.084140 total=0.167172
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-29 12:05:42] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:05:42] [INFO] Running nc (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+fed7e70decff3ee9272917a468110e8f687fa8bba22d74ffe6e68b8fd5414ed0
+=== Difference ===
+Metric          Value       
+bytes_recv      433565      
+bytes_sent      4084        
+packets_recv    48          
+packets_sent    50          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.040995 tcp=0.050933 tls=0.417398 total=0.487640
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+[2026-04-29 12:05:44] [INFO] Cooling down (10s)
+[2026-04-29 12:05:54] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:05:54] [INFO] Running nc (runtime=runsc)
+docker run -d --memory=8g --memory-swap=8g --runtime=runsc --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+80b129c266b2c81f7b422a12e6383432ad4d3a04168b299c8c35a3486f7c2eac
+=== Difference ===
+Metric          Value       
+bytes_recv      433053      
+bytes_sent      3292        
+packets_recv    39          
+packets_sent    38          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.032227 tcp=0.042467 tls=0.088849 total=0.138633
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-29 12:05:55] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=1/2]
+[2026-04-29 12:05:55] [INFO] Running nc (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+0d268392c50f8481b4e700b76b9e97771cadc2ee4399650e8953a53a0e3274c7
+=== Difference ===
+Metric          Value       
+bytes_recv      434005      
+bytes_sent      3776        
+packets_recv    44          
+packets_sent    44          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.067167 tcp=0.078215 tls=0.143447 total=0.282517
+=== TCP Retransmits ===
+RetransSegs: 1
+net_curl_low
+[2026-04-29 12:05:59] [INFO] Cooling down (10s)
+[2026-04-29 12:06:09] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=2/2]
+[2026-04-29 12:06:09] [INFO] Running nc (runtime=io.containerd.kata.v2)
+docker run -d --memory=8g --memory-swap=8g --runtime=io.containerd.kata.v2 --cpuset-cpus=0-7 --name net_curl_low net_curl_low 1
+7333bd5e7c3a480df2e93ab02427b40294efd58379115225d2d3c47327138d57
+=== Difference ===
+Metric          Value       
+bytes_recv      433951      
+bytes_sent      3436        
+packets_recv    43          
+packets_sent    40          
+errin           0           
+errout          0           
+dropin          0           
+dropout         0           
+=== Curl Timing ===
+dns=0.055869 tcp=0.068301 tls=0.141066 total=0.202412
+=== TCP Retransmits ===
+RetransSegs: 0
+net_curl_low
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================

@@ -1,0 +1,961 @@
+=== snapshot_0 1777455511458155221 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	22183
+Ngid:	0
+Pid:	22183
+PPid:	22170
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	22183	1
+NSpid:	22183	1
+NSpgid:	22183	1
+NSsid:	22183	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	5/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	13
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777455967699861922 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	44616
+Ngid:	0
+Pid:	44616
+PPid:	44604
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	44616	1
+NSpid:	44616	1
+NSpgid:	44616	1
+NSsid:	44616	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      52 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	5/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	14
+nonvoluntary_ctxt_switches:	1
+=== snapshot_0 1777455980357326310 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	45424
+Ngid:	0
+Pid:	45424
+PPid:	45412
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	45424	1
+NSpid:	45424	1
+NSpgid:	45424	1
+NSsid:	45424	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	4/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	14
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777455991700060488 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	46288
+Ngid:	0
+Pid:	46288
+PPid:	46276
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	46288	1
+NSpid:	46288	1
+NSpgid:	46288	1
+NSsid:	46288	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2736 kB
+VmRSS:	    2736 kB
+RssAnon:	     144 kB
+RssFile:	    2592 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	4/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	16
+nonvoluntary_ctxt_switches:	1
+=== snapshot_0 1777456699432417010 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	82330
+Ngid:	0
+Pid:	82330
+PPid:	82310
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	82330	1
+NSpid:	82330	1
+NSpgid:	82330	1
+NSsid:	82330	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      44 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	5/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	17
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458113294709845 ===
+=== snapshot_0 1777458125089251466 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	145930
+Ngid:	0
+Pid:	145930
+PPid:	145918
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	145930	1
+NSpid:	145930	1
+NSpgid:	145930	1
+NSsid:	145930	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	4/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	13
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458137457944291 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	146794
+Ngid:	0
+Pid:	146794
+PPid:	146782
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	146794	1
+NSpid:	146794	1
+NSpgid:	146794	1
+NSsid:	146794	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    3024 kB
+VmRSS:	    3024 kB
+RssAnon:	     144 kB
+RssFile:	    2880 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      52 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	4/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	16
+nonvoluntary_ctxt_switches:	1
+=== snapshot_0 1777458420627004954 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	165861
+Ngid:	0
+Pid:	165861
+PPid:	165849
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	165861	1
+NSpid:	165861	1
+NSpgid:	165861	1
+NSsid:	165861	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	5/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	19
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458433415679848 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	166703
+Ngid:	0
+Pid:	166703
+PPid:	166690
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	166703	1
+NSpid:	166703	1
+NSpgid:	166703	1
+NSsid:	166703	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      52 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	4/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	19
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777458451103240130 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	167846
+Ngid:	0
+Pid:	167846
+PPid:	167833
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	167846	1
+NSpid:	167846	1
+NSpgid:	167846	1
+NSsid:	167846	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2736 kB
+VmRSS:	    2736 kB
+RssAnon:	     144 kB
+RssFile:	    2592 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      56 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	4/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	57
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777539213885836157 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	2051401
+Ngid:	0
+Pid:	2051401
+PPid:	2051388
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	2051401	1
+NSpid:	2051401	1
+NSpgid:	2051401	1
+NSsid:	2051401	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      52 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	2/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	17
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777539227524311800 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	2052281
+Ngid:	0
+Pid:	2052281
+PPid:	2052270
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	2052281	1
+NSpid:	2052281	1
+NSpgid:	2052281	1
+NSsid:	2052281	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      52 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	2/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	19
+nonvoluntary_ctxt_switches:	1
+=== snapshot_0 1777539271020437253 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	2055765
+Ngid:	0
+Pid:	2055765
+PPid:	2055751
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	2055765	1
+NSpid:	2055765	1
+NSpgid:	2055765	1
+NSsid:	2055765	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2736 kB
+VmRSS:	    2736 kB
+RssAnon:	     144 kB
+RssFile:	    2592 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      52 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	3/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	19
+nonvoluntary_ctxt_switches:	2
+=== snapshot_0 1777539291106031883 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	2056810
+Ngid:	0
+Pid:	2056810
+PPid:	2056798
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	2056810	1
+NSpid:	2056810	1
+NSpgid:	2056810	1
+NSsid:	2056810	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2880 kB
+VmRSS:	    2880 kB
+RssAnon:	     144 kB
+RssFile:	    2736 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	1/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	19
+nonvoluntary_ctxt_switches:	0
+=== snapshot_0 1777539317719160225 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	2058107
+Ngid:	0
+Pid:	2058107
+PPid:	2058095
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	2058107	1
+NSpid:	2058107	1
+NSpgid:	2058107	1
+NSsid:	2058107	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2736 kB
+VmRSS:	    2736 kB
+RssAnon:	     144 kB
+RssFile:	    2592 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	1/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	56
+nonvoluntary_ctxt_switches:	0
+=== snapshot_1 1777539317773112745 ===
+Name:	entrypoint.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	2058107
+Ngid:	0
+Pid:	2058107
+PPid:	2058095
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	0 
+NStgid:	2058107	1
+NSpid:	2058107	1
+NSpgid:	2058107	1
+NSsid:	2058107	1
+Kthread:	0
+VmPeak:	    4056 kB
+VmSize:	    4056 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    2736 kB
+VmRSS:	    2736 kB
+RssAnon:	     144 kB
+RssFile:	    2592 kB
+RssShmem:	       0 kB
+VmData:	     300 kB
+VmStk:	     132 kB
+VmExe:	     804 kB
+VmLib:	    1668 kB
+VmPTE:	      48 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	1
+SigQ:	1/31127
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000000004
+SigCgt:	0000000000010002
+CapInh:	0000000000000000
+CapPrm:	00000000a80425fb
+CapEff:	00000000a80425fb
+CapBnd:	00000000a80425fb
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	3ffff
+Cpus_allowed_list:	0-17
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	56
+nonvoluntary_ctxt_switches:	0

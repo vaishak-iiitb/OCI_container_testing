@@ -1,0 +1,9 @@
+PHASE_ENTRYPOINT 1777539443688454775
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether 92:c1:88:44:42:eb brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.2/16 brd 172.17.255.255 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::90c1:88ff:fe44:42eb/64 scope link tentative proto kernel_ll 
+       valid_lft forever preferred_lft forever
+PHASE_NETUP 1777539443716585421
+PHASE_PORT_READY 1777539453877116710

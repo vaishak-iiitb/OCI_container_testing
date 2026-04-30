@@ -1,0 +1,65 @@
+
+==================================================================
+Benchmark Suite Started
+==================================================================
+[2026-04-30 08:41:33] [INFO] Benchmark: nc
+[2026-04-30 08:41:33] [INFO] Iterations: 2
+[2026-04-30 08:41:33] [INFO] Runtimes: runc crun youki runsc io.containerd.kata.v2
+
+==================================================================
+Building Benchmarks
+==================================================================
+[2026-04-30 08:41:33] [INFO] Building nc
+
+==================================================================
+Runtime: runc
+==================================================================
+[2026-04-30 08:42:21] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=1/2]
+[2026-04-30 08:42:21] [INFO] Running nc (runtime=runc)
+[2026-04-30 08:42:23] [INFO] Cooling down (10s)
+[2026-04-30 08:42:33] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=2/2]
+[2026-04-30 08:42:33] [INFO] Running nc (runtime=runc)
+
+==================================================================
+Runtime: crun
+==================================================================
+[2026-04-30 08:42:34] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=1/2]
+[2026-04-30 08:42:34] [INFO] Running nc (runtime=crun)
+[2026-04-30 08:42:36] [INFO] Cooling down (10s)
+[2026-04-30 08:42:46] [INFO] [Runtime=crun] [Benchmark=nc] [Iteration=2/2]
+[2026-04-30 08:42:46] [INFO] Running nc (runtime=crun)
+
+==================================================================
+Runtime: youki
+==================================================================
+[2026-04-30 08:42:47] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=1/2]
+[2026-04-30 08:42:47] [INFO] Running nc (runtime=youki)
+[2026-04-30 08:42:48] [INFO] Cooling down (10s)
+[2026-04-30 08:42:58] [INFO] [Runtime=youki] [Benchmark=nc] [Iteration=2/2]
+[2026-04-30 08:42:58] [INFO] Running nc (runtime=youki)
+
+==================================================================
+Runtime: runsc
+==================================================================
+[2026-04-30 08:42:59] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=1/2]
+[2026-04-30 08:42:59] [INFO] Running nc (runtime=runsc)
+[2026-04-30 08:43:01] [INFO] Cooling down (10s)
+[2026-04-30 08:43:11] [INFO] [Runtime=runsc] [Benchmark=nc] [Iteration=2/2]
+[2026-04-30 08:43:11] [INFO] Running nc (runtime=runsc)
+
+==================================================================
+Runtime: io.containerd.kata.v2
+==================================================================
+[2026-04-30 08:43:13] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=1/2]
+[2026-04-30 08:43:13] [INFO] Running nc (runtime=io.containerd.kata.v2)
+[2026-04-30 08:43:19] [INFO] Cooling down (10s)
+[2026-04-30 08:43:29] [INFO] [Runtime=io.containerd.kata.v2] [Benchmark=nc] [Iteration=2/2]
+[2026-04-30 08:43:29] [INFO] Running nc (runtime=io.containerd.kata.v2)
+
+==================================================================
+Cleanup
+==================================================================
+
+==================================================================
+Suite Completed
+==================================================================
