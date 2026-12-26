@@ -1,36 +1,40 @@
-I'll break down the data from the second iterations to avoid cold-start caching issues, focusing on how the low-level metrics confirm exactly how these runtimes operate.
+# Network latency results
 
-Because `curl` times are accumulated (i.e., `tcp` includes `dns` time, and `tls` includes `tcp`), we have to subtract them to find the true latency of the network layers.
+Each runtime fetched `https://www.w3schools.com` twice on 30 April 2026. The table uses the second run.
 
-### 1. TCP & TLS Latency (The Networking Overhead)
-*   **True TCP Handshake** (`tcp` - `dns`):
-    *   **youki**: ~9ms
-    *   **crun**: ~12ms
-    *   **runc**: ~40ms
-    *   **runsc** (gVisor): ~11ms
-    *   **kata**: ~45ms
-*   **True TLS Handshake** (`tls` - `tcp`):
-    *   **youki**: ~31ms
-    *   **crun**: ~43ms
-    *   **runsc** (gVisor): ~53ms
-    *   **runc**: ~53ms
-    *   **kata**: ~88ms
+curl reports cumulative times, so the TCP handshake is `tcp - dns` and the TLS handshake is `tls - tcp`.
 
-**Hypothesis Confirmed:** Native containers (`youki`/`crun`) are incredibly fast because they just use a direct Linux `veth` bridge to hit the host network card. 
-`Kata` is visibly the slowest. This is exactly what we expect from virtualization: for a TCP and TLS handshake to complete, every single packet crossing the wire has to be brokered through a `virtio-net` boundary, causing multiple KVM guest-to-host exits that inflate latency in back-and-forth handshakes.
+| Runtime | TCP handshake | TLS handshake |
+| ------- | ------------- | ------------- |
+| youki   | 9 ms  | 31 ms |
+| runsc   | 11 ms | 53 ms |
+| crun    | 12 ms | 43 ms |
+| runc    | 40 ms | 52 ms |
+| Kata    | 45 ms | 88 ms |
 
-### 2. Socket Statistics & Network Namespaces (`ss -s`)
-The most fascinating part of the low-level analysis isn't the latency, but how the sockets are reported:
-*   **runc / crun / youki**: `ss -s` successfully reads `/proc` and reports exactly **41 closed TCP sockets**. Because these are native containers, they are querying the actual Linux kernel's network stack inside the container namespace, viewing the exact historical trace of the `curl` connection opening and closing.
-*   **runsc (gVisor)**: `ss` and `softnet_stats` completely fail with `No such file or directory`. **Hypothesis Confirmed:** gVisor does not use the Linux kernel TCP/IP stack. It implements its own "Netstack" entirely in Go user-space. Because it's completely abstracted to protect the host kernel, standard Linux kernel socket statistic files don't even exist inside the container.
-*   **kata**: Reports **36 total sockets, with 2 UDP sockets**. **Hypothesis Confirmed:** Kata boots an entire, literal Virtual Machine Guest OS. The network stack you are reading belongs to the *Guest Linux Kernel*, not the host. The UDP sockets you are seeing are likely DHCP binding calls or guest OS telemetry occurring silently in Kata's micro-VM background, completely separate from the `curl` command. 
+## Latency
 
-### Conclusion
-Your net test perfectly illustrates the architectural boundaries: Kata pays a heavy virtualization penalty for TCP/TLS handshakes, gVisor completely hides its user-space network stack from standard Linux utilities, and pure OCI runtimes (like `youki` and `crun`) efficiently utilize raw host network bridging.
+Kata was the slowest in both columns. Its traffic passes through a virtual network card, which adds work for every packet, so some extra delay is expected.
 
+The gap between runc and the other native runtimes is harder to explain, since all three use the same kernel network stack. The request goes to a public website, so ordinary internet variation is part of every number here. Kata's TCP handshake, for example, was 18 ms in the first run and 45 ms in the second.
 
+No run had any TCP retransmissions.
 
+## Socket statistics
 
+The output of `ss -s` shows which network stack each container is using:
+
+- **runc, crun and youki** use the host kernel, and `ss` reports 41 closed TCP sockets before each request.
+- **runsc** has no `/proc/net/softnet_stat`, and `ss` cannot read its socket counters. This fits gVisor's design, where a user-space network stack replaces the kernel one.
+- **Kata** reports 36 sockets in total, including 2 UDP sockets. These belong to the guest kernel rather than the host. We did not identify what opened the UDP sockets.
+
+## Summary
+
+The socket data shows a clear difference between native containers, gVisor and Kata. The latency data is weaker: Kata looks slower, but two requests to an external site are not enough to rank the rest. Repeating the test against a local server would remove most of the noise.
+
+## Raw output
+
+```text
 Runtime: runc
 ==================================================================
 [2026-04-30 08:42:21] [INFO] [Runtime=runc] [Benchmark=nc] [Iteration=1/2]
@@ -480,3 +484,4 @@ Cleanup
 ==================================================================
 Suite Completed
 ==================================================================
+```

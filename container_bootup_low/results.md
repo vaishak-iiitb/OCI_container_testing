@@ -1,34 +1,42 @@
+# Container startup results
 
-I'll break down the data from the third iterations to evaluate stable-state performance, focusing on how these metrics validate our hypotheses about runtime architectures.
+Each runtime was started three times on 30 April 2026. Total time runs from just before `docker run` until Apache answers its first HTTP request. The table shows the third run.
 
-### 1. The Virtualization Penalty (Kata vs Native)
-The starkest contrast in this dataset is why Kata takes **11.7 seconds** while runc takes **0.46 seconds**. 
+| Runtime | Total | Runtime overhead | Apache init |
+| ------- | ----- | ---------------- | ----------- |
+| runc    | 461 ms | 359 ms | 31 ms |
+| runsc   | 812 ms | not recorded | not recorded |
+| youki   | 1,593 ms | 748 ms | 21 ms |
+| Kata    | 11,788 ms | 1,504 ms | 10,188 ms |
+| crun    | 14,638 ms | 6,070 ms | 62 ms |
 
-If we look at the breakdown in Kata's Iteration 3:
-*   **Runtime Overhead (docker run -> entrypoint):** 1.5 seconds. This confirms our hypothesis that Kata has to launch a QEMU/Firecracker hypervisor, allocate RAM, and boot a guest Linux kernel. runc only takes 0.35 seconds to accomplish the same by just calling `unshare()` to create namespaces.
-*   **Apache Init (entrypoint -> port ready):** **10.1 seconds!** (Compared to 31ms in runc). 
-    *   *Why?* The Apache binary and all its modules reside on the host filesystem. Kata runs them inside a VM guest, sharing the filesystem via `virtio-fs`. When Apache boots, it spams thousands of `open()` and `read()` syscalls to load `.so` modules. Every single read has to cross the virtualization boundary (KVM exit -> host page cache -> guest), crippling the application's startup time.
+Runtime overhead is the time from `docker run` to the container entrypoint. Apache init is the time from the entrypoint to port 80 being open. The two do not add up to the total because some time falls outside both.
 
-### 2. The Sandbox Filesystem Quirk (gVisor / runsc)
-*   **runsc** completed the total wall-clock in a remarkably fast **812ms**. This makes sense—unlike Kata, gVisor does not boot a VM; it just starts a user-space Go sentry. 
-*   However, its internal metrics (Apache init and Runtime overhead) show **0 ms**. 
-    *   *Why?* Our low-level test extracts `/tmp/phases.log` from the container file system at the end of the run. Because gVisor uses a highly abstracted filesystem proxy (the "gofer"), file writes inside the container often buffer in user-space and aren't immediately flushed to the host layer where `docker cp` expects them, resulting in missing data.
+## Kata
 
-### 3. Native Runtimes & Daemon Contention
-*   **runc**: The absolute winner at **461ms**. It does no virtualization and leverages the host page cache directly. Apache starts in 30 milliseconds.
-*   **youki**: Also fast at **1.5 seconds**. 
-*   **crun**: Showed an anomaly, starting at ~760ms in Iteration 1 but blowing up to **14.6 seconds** by Iteration 3. The huge "Unaccounted (overlap)" time of 8.5 seconds indicates that the Docker Daemon or the host OS cgroup manager locked up while processing crun's rapid start/stop cycles, delaying the container creation. 
+Kata took about 26 times as long as runc. Booting the VM explains only part of that: 1.5 s went to runtime overhead and 10.2 s to Apache starting up inside the guest.
 
-### Conclusion
-This bootup benchmark perfectly illustrates the trade-offs of strong isolation: **Kata Containers** suffer immense penalties in application initialization if the application requires heavy disk I/O on boot (like loading Apache modules) due to `virtio-fs` overhead. Native runtimes (`runc`) bypass this entirely.
+The likely cause is the shared filesystem. Apache loads many modules at startup, and under Kata each file access goes from the guest to the host. We did not measure virtio-fs directly, so this still needs to be checked.
 
+## runsc (gVisor)
 
+Total time fell over the three runs, from 1,610 ms to 1,213 ms to 812 ms. The 0 ms phase values in the log are missing data, not real timings: `phases.log` could not be copied out of the container. The file may not have been visible to `docker cp` through gVisor's filesystem layer.
 
+## runc, crun and youki
 
+- runc took 628, 1,046 and 461 ms.
+- youki took 7,499, 526 and 1,593 ms. Its slow first run had 6,996 ms outside the two measured phases.
+- crun got slower each time: 764, 8,019 and 14,638 ms. In the last run, 8,506 ms fell outside the measured phases.
 
+Apache init stayed between 21 and 62 ms for all three, so the delays came from outside the container. Contention in the Docker daemon or cgroup setup is possible, but these logs do not show the cause. With only three runs and this much variation, the crun and youki numbers should not be used to rank them.
 
+## Summary
 
-==================================================================
+runc was the fastest and most consistent. Kata was slow every time, mostly because of Apache startup in the guest. The crun and youki tests need more runs on an idle host.
+
+## Raw output
+
+```text
 Runtime: runc
 ==================================================================
 [2026-04-30 08:54:01] [INFO] [Runtime=runc] [Benchmark=cb] [Iteration=1/3]
@@ -395,3 +403,4 @@ Cleanup
 ==================================================================
 Suite Completed
 ==================================================================
+```
